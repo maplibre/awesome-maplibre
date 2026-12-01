@@ -125,6 +125,11 @@ are designated with a ✅, and hosted projects with a 💙.
 - [maplibre-react-components](https://maplibre-react-components.pentatrion.com/) - Lightweight MapLibre only binding for React.
 - [react-mapbox-gl](https://github.com/alex3165/react-mapbox-gl) - Provides a React integration.
 
+<!-- cspell:ignore solidjs -->
+#### [Solid](https://www.solidjs.com/)
+
+- [maplibre-solidjs](https://github.com/BenjaminLucier/maplibre-solidjs) - SolidJS 2 components for MapLibre GL JS, with [docs and examples](https://benjaminlucier.github.io/maplibre-solidjs/).
+
 #### [Svelte](https://svelte.dev)
 
 - [sveltekit-maplibre-boilerplate](https://github.com/watergis/sveltekit-maplibre-boilerplate) - A preconfigured template repository develop a MapLibre application in svelte/sveltekit.
