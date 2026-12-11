@@ -409,6 +409,7 @@ are designated with a ✅, and hosted projects with a 💙.
 - [Pumperly](https://pumperly.com) ([Code](https://github.com/GeiserX/pumperly)) - Open-source fuel price comparison and EV charging route planner. Features route planning, station clustering, and price color scales. Self-hostable.
 - NZ’s authoritative and open digital [basemap service](https://github.com/linz/basemaps) for LINZ and the public is using [MapLibre](https://github.com/linz/basemaps/pull/1689)
 - [OpenHistoricalMap](https://www.openhistoricalmap.org/) – collaborative project to map the history of the world in detail, powered by MapLibre with maplibre-gl-leaflet
+- [Port Arthur & Dalny](https://historyofdalian.com/en/karta/) - Interactive historical map of Dalian and Lüshun with archival map overlays, adjustable opacity, and place markers linked to historical notes. Built with MapLibre GL JS.
 - [OpenStreetMap Americana Style](https://github.com/osm-americana/openstreetmap-americana#openstreetmap-americana-style) - A quintessentially American map style, powered by [MapLibre](https://github.com/osm-americana/openstreetmap-americana#technology-stack)
 - [Outdoor Pitstop](https://outdoorpitstop.com/en-gb) - Benches, drinking water and public toilets for walkers and cyclists in 44 European countries, on one map built with MapLibre GL JS and OpenFreeMap tiles. Also iOS and Android apps.
 - [Paddling Spots](https://paddlingspots.com) - Platform to share paddle spots, find rentals and explore locations on the map. Uses MapLibre and ngx-maplibre-gl.
