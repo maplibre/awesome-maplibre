@@ -453,3 +453,4 @@ are designated with a ✅, and hosted projects with a 💙.
 
 - [Expo MapLibre native + web demo](https://github.com/Jaza/expo-maplibre-native-plus-web-demo) - Demo Expo app using [maplibre-react-native](https://github.com/maplibre/maplibre-react-native) for native, and falling back to [react-map-gl](https://github.com/visgl/react-map-gl) with [maplibre-gl-js](https://github.com/maplibre/maplibre-gl-js) for web.
 - [gta6-map](https://github.com/wesomitsu/gta6-map) - Neon 3D MapLibre GL JS styles with place pins and stays and food demos. [demo](https://wesomitsu.github.io/gta6-map/)
+- [Merida 3D](https://merida3d.aracena.dev/) - Interactive 2D/3D cartography and architectural atlas of Merida State (23 municipalities and 16,382 extruded buildings) powered by MapLibre GL JS, Three.js, and PMTiles on Cloudflare Workers. [case study](https://aracena.dev/en/projects/merida-3d/)
