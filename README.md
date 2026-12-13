@@ -299,6 +299,9 @@ are designated with a ✅, and hosted projects with a 💙.
 - [MapTiler](https://www.maptiler.com/)
 - [Maptoolkit.com](https://www.maptoolkit.com/) - Maptoolkit Enterprise
 - [Maptoolkit.org](https://www.maptoolkit.org/) - Maptoolkit Community License, free vector tile provider
+- [MarineCharts](https://marinecharts.io/) - Nautical chart vector tiles and ready-made MapLibre styles built from official NOAA
+  and Canadian Hydrographic Service ENCs, covering US and Canadian coastal waters and the Great Lakes. Works with MapLibre GL JS
+  and MapLibre Native. [docs](https://marinecharts.io/docs) 
 - [Mercator](https://mercator.blue/) - Gridded earth data (weather, ocean, air quality, elevation) as value-encoded Web Mercator tiles, with an open-source MapLibre SDK for colormapped rasters, wind and current streamlines, arrows and contours.
 - [**Mierune**](https://www.mierune.co.jp/?lang=en)
 - [OpenFreeMap](https://openfreemap.org/)
@@ -335,6 +338,8 @@ are designated with a ✅, and hosted projects with a 💙.
 - [terrain-viewer](https://terrain-viewer.iconem.com/) - Explore, compare and tune terrain DTM visualization, with interactive hillshading, color-relief, contours, basemap as well as terrain analysis (slope, curvature, TPI, TRI, roughness etc) and relief visualization (Sky View Factor, openness, Local Relief Model).
 - [tilefeed](https://github.com/muimsd/tilefeed) - PostGIS vector tile pipeline — generates MBTiles via Tippecanoe with incremental updates via PostgreSQL LISTEN/NOTIFY.
 - [TileJSON vector layer zoom range check](https://kit.chcbz.net/tools/tilejson-vector-layer-zoom-check/) - Local browser preflight for vector sources: compares declared layer zoom ranges with the tileset range before using the source in a map.
+- [Vector Tile Inspector](https://marinecharts.io/tools/vector-tile-inspector) - Free in-browser viewer for MVT and PMTiles: load
+  a tile URL and inspect layers, features and properties on a MapLibre map.
 - [Vector Tile Lab](https://github.com/spider-hand/vector-tile-lab) - An interactive sandbox to tune vector tiles.
 - [QGIS2VectorTiles](https://gallpeters.github.io/QGIS2VectorTiles/) - An end-to-end QGIS plugin that exports styled projects into a complete, efficient MapLibre package (tiles, style sheets, sprites, glyphs, and a ready-to-use web viewer) with tight data-style coupling, guaranteeing the output contains only the required data and styling.
 - [MapLibre MCP Server](https://github.com/CodeStorm-Hub/maplibre_mcp) - All-in-One Model Context Protocol (MCP) server for MapLibre WebGL, Native C++, Flutter widgets, PMTiles archives, and Martin Rust tile servers.
