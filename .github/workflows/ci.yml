@@ -18,5 +18,6 @@ jobs:
           node-version: 22
       - run: wget https://raw.githubusercontent.com/maplibre/maplibre-gl-js/refs/heads/main/.cspell.json
       - name: Blank out everything but the sections the MapLibre GL JS docs include
-        run: awk '/<!-- \[JAVASCRIPT-(BINDINGS|PLUGINS)\]:BEGIN -->/ {on=1} {print on ? $0 : ""} /<!-- \[JAVASCRIPT-(BINDINGS|PLUGINS)\]:END -->/ {on=0}' README.md > docs-sections.md
+        run: |
+          awk '/<!-- \[JAVASCRIPT-(BINDINGS|PLUGINS)\]:BEGIN -->/ {on=1} {print on ? $0 : ""} /<!-- \[JAVASCRIPT-(BINDINGS|PLUGINS)\]:END -->/ {on=0}' README.md > docs-sections.md
       - run: npx cspell docs-sections.md
