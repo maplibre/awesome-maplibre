@@ -307,6 +307,7 @@ are designated with a ✅, and hosted projects with a 💙.
 - [OpenFreeMap](https://openfreemap.org/)
 - [OSM Americana Community Vector Tile Server](https://tile.ourmap.us/)
 - [Protomaps](https://protomaps.com/)
+- [RRevX Maps](https://rrevx.com/maps/) - Vector tiles, OSRM-compatible routing (car and motorcycle) and Thai/Lao/English place search for Thailand and Laos, with a MapLibre-ready style and a free monthly tier.
 - [Seamap](https://openwaters.io/charts/seamap) - Open source nautical chart tiles and MapLibre style, rendered weekly from OpenStreetMap seamark data.
 - [Seascape](https://openwaters.io/charts/seascape) - Open source global bathymetry tiles with a ready-made nautical style.
 - [Stadia Maps](https://stadiamaps.com/)
@@ -384,8 +385,10 @@ are designated with a ✅, and hosted projects with a 💙.
 - [HeatmapSEO](https://heatmapseo.com) ([Code](https://github.com/BennettBlackCode/heatmapseo)) - Open-source local SEO tool that maps a business's Google Maps rank at every point on a grid as a color-coded heatmap. It is built with MapLibre GL JS on OpenFreeMap tiles.
 - [Herb Atlas](https://herbatlas.fyi) ([Code](https://github.com/tinykite/herb-atlas)) - Collaborative project mapping medicinal herb farms with a focus on sustainable + regenerative practices.
 - [HIFLD Next](https://hifld.publicenvirodata.org) ([Code](https://github.com/Public-Environmental-Data-Partners/hifld-next)) - Free catalog of US infrastructure datasets from the Homeland Infrastructure Foundation-Level Data (HIFLD) collection, maintained by Public Environmental Data Partners. Each dataset can be previewed on a MapLibre GL JS map drawn from PMTiles vector tiles and downloaded as GeoParquet; also served through OGC API - Features and an MCP server.
+- [HoopSatellite](https://hoopsatellite.com) - Free map of basketball courts and gyms, from OpenStreetMap, official open data and that a detector found in aerial photos, with a page per court, town and country. Built with MapLibre GL JS on OpenFreeMap tiles.
 - [Hory.app](https://hory.app) — Web/iOS/Android app for logging mountain summit visits, backed by a database of 350,000+ mountains worldwide. Uses MapLibre GL JS for online and offline maps.
 - [House Planner](https://app.homedesignsai.pro) ([Code](https://github.com/egmalt/house-planner)) - Self-hosted planner for a private house: the true-scale floor plan is overlaid on satellite imagery with MapLibre GL JS, geo-referenced by the plan origin and rotation, with the parcel boundary from GeoJSON.
+- [huckepack](https://huckepack.me) - Free guide to official long-distance hiking trails: one page per trail with its official stages, terrain, climate by month, water points and places to sleep, every figure naming its source. Trail maps built with MapLibre GL JS, maplibre-contour and OpenFreeMap tiles on OpenStreetMap data; a static Astro site.
 - [Israel Hiking Map](https://israelhiking.osm.org.il) has maps, route planning, and travel information for Israel.
 - [kanari](https://kanari.io) ([Code](https://github.com/vria-consulting/vria-fire-detect)) - Free near-real-time world map of wildfire ignitions: NASA FIRMS, GOES and Meteosat MTG hotspots clustered into fire events, AI-verified witness reports, live firefighting aircraft (ADS-B), one permanent page per significant fire. MapLibre GL JS on CARTO/OSM tiles; open data CSV (CC BY 4.0), REST API and MCP server, in 4 languages.
 - [Kibana](https://github.com/elastic/kibana#kibana), a browser-based analytics and search dashboard for Elasticsearch has migrated to [MapLibre](https://github.com/elastic/kibana/issues/108742)
