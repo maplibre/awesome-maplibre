@@ -58,7 +58,7 @@ are designated with a ✅, and hosted projects with a 💙.
 
 ### React Native
 
-- 💙 [MapLibre React Native](https://github.com/maplibre/maplibre-react-native) - A MapLibre module for React Native (including Expo support).
+- 💙 [MapLibre React Native](https://github.com/maplibre/maplibre-react-native) - A MapLibre module for React Native (including Expo sup).
 
 ### SwiftUI
 
@@ -74,7 +74,7 @@ are designated with a ✅, and hosted projects with a 💙.
 ### Python
 
 - [py-maplibregl](https://github.com/eoda-dev/py-maplibregl) - Python bindings for MapLibre GL JS with docs [eoda-dev.github.io/py-maplibregl](https://eoda-dev.github.io/py-maplibregl/) and examples [eoda-dev.github.io/py-maplibregl/examples/road_safety](https://eoda-dev.github.io/py-maplibregl/examples/road_safety/).
-- [leafmap](https://github.com/opengeos/leafmap/) - A python package that supports the MapLibre mapping backend with docs [leafmap.org](https://leafmap.org) and examples [leafmap.org/maplibre/overview](https://leafmap.org/maplibre/overview)
+- [leafmap](https://github.com/opengeos/leafmap/) - A python package that sups the MapLibre mapping backend with docs [leafmap.org](https://leafmap.org) and examples [leafmap.org/maplibre/overview](https://leafmap.org/maplibre/overview)
 - [plotly.py](https://plotly.com/python/maps/) - Create analytical geospatial figures with MapLibre GL JS in python.
 
 ### Qt (C++)
@@ -133,7 +133,7 @@ are designated with a ✅, and hosted projects with a 💙.
 
 - [sveltekit-maplibre-boilerplate](https://github.com/watergis/sveltekit-maplibre-boilerplate) - A preconfigured template repository develop a MapLibre application in svelte/sveltekit.
 - [svelte-maplibre](https://github.com/dimfeld/svelte-maplibre) - Provides a Svelte integration.
-- [svelte-maplibre-components](https://github.com/watergis/svelte-maplibre-components) - A set of maplibre plugins to integrate with svelte/sveltekit. The repository consists of various useful plugins such as export plugin, legend plugin, measure plugin, attribute table plugin, tour plugin, etc.
+- [svelte-maplibre-components](https://github.com/watergis/svelte-maplibre-components) - A set of maplibre plugins to integrate with svelte/sveltekit. The repository consists of various useful plugins such as ex plugin, legend plugin, measure plugin, attribute table plugin, tour plugin, etc.
 - [svelte-maplibre-gl](https://github.com/MIERUNE/svelte-maplibre-gl) - Svelte (v5) component wrapping MapLibre GL JS to provide declarative handling of GL JS through familiar API.
 
 #### [VueJS](https://vuejs.org/)
@@ -425,6 +425,7 @@ are designated with a ✅, and hosted projects with a 💙.
 - [Pharos AI](https://conflicts.app) - Open-source real-time intelligence dashboard for geopolitical conflict tracking with interactive MapLibre-based geospatial visualization. ([Source Code](https://github.com/Juliusolsson05/pharos-ai))
 - [Plantaube](https://plantaube.com) – A free Webtool to create custom urban maps and site plans out of OSM-data. Optimized for Urban Planners and Architects.
 - [PlaySG](https://playsg.sg) - Map of every playground in Singapore (~2,300) for parents - shade, water play, age fit and ratings. MapLibre GL JS with weekly-refreshed OpenStreetMap data.
+- [Port Arthur & Dalny](https://historyofdalian.com/en/karta/) - Interactive historical map of Dalian and Lüshun with archival map overlays, adjustable opacity, and place markers linked to historical notes. Built with MapLibre GL JS.
 - [Pumperly](https://pumperly.com) ([Code](https://github.com/GeiserX/pumperly)) - Open-source fuel price comparison and EV charging route planner. Features route planning, station clustering, and price color scales. Self-hostable.
 - [TectonicPlateMap.org](https://tectonicplatemap.org/) - Interactive Earth geophysics and seismology web app exploring all 52 tectonic plates (PB2002), fault boundaries, live USGS earthquakes, and active volcanoes. Built with MapLibre GL JS with offline vector tile support.
 - [Queering the Map](https://www.queeringthemap.com) ([Code](https://github.com/radical-data/queering-the-map)) - A crowd-sourced platform for anonymously pinning queer experiences on a global map.
