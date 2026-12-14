@@ -293,11 +293,15 @@ are designated with a ✅, and hosted projects with a 💙.
 - [Mapbox](https://www.mapbox.com/)
 - [MapIron](https://mapiron.com/docs/maplibre) - Hosted OpenStreetMap vector and raster tiles with MapLibre styles, plus static map images and geocoding, on plans with hard monthly caps.
 - [MapMetrics GL / MapAtlas](https://mapatlas.eu) - Mapbox GL style-spec compatible mapping service with built-in MVT tiles, geocoding, routing, and search. [GitHub](https://github.com/MapMetrics/mapmetrics-gl)
+- [Mapricot](https://mapricot.com/features/map-tiles/) - Free map tiles from OpenStreetMap in six MapLibre styles, plus geocoding, places, and routing APIs.
 - [MapScale](https://mapscale.io/) - Hosted Thailand MapLibre styles and OpenMapTiles-profile vector tiles with Thai/English geocoding, autocomplete, routing and static maps.
 - [Mapterhorn](https://github.com/mapterhorn/mapterhorn) - Free, open, regularly-rebuilt global elevation (Terrarium-encoded) tile source.
 - [MapTiler](https://www.maptiler.com/)
 - [Maptoolkit.com](https://www.maptoolkit.com/) - Maptoolkit Enterprise
 - [Maptoolkit.org](https://www.maptoolkit.org/) - Maptoolkit Community License, free vector tile provider
+- [MarineCharts](https://marinecharts.io/) - Nautical chart vector tiles and ready-made MapLibre styles built from official NOAA
+  and Canadian Hydrographic Service ENCs, covering US and Canadian coastal waters and the Great Lakes. Works with MapLibre GL JS
+  and MapLibre Native. [docs](https://marinecharts.io/docs) 
 - [Mercator](https://mercator.blue/) - Gridded earth data (weather, ocean, air quality, elevation) as value-encoded Web Mercator tiles, with an open-source MapLibre SDK for colormapped rasters, wind and current streamlines, arrows and contours.
 - [**Mierune**](https://www.mierune.co.jp/?lang=en)
 - [OpenFreeMap](https://openfreemap.org/)
@@ -334,10 +338,13 @@ are designated with a ✅, and hosted projects with a 💙.
 - [terrain-viewer](https://terrain-viewer.iconem.com/) - Explore, compare and tune terrain DTM visualization, with interactive hillshading, color-relief, contours, basemap as well as terrain analysis (slope, curvature, TPI, TRI, roughness etc) and relief visualization (Sky View Factor, openness, Local Relief Model).
 - [tilefeed](https://github.com/muimsd/tilefeed) - PostGIS vector tile pipeline — generates MBTiles via Tippecanoe with incremental updates via PostgreSQL LISTEN/NOTIFY.
 - [TileJSON vector layer zoom range check](https://kit.chcbz.net/tools/tilejson-vector-layer-zoom-check/) - Local browser preflight for vector sources: compares declared layer zoom ranges with the tileset range before using the source in a map.
+- [Vector Tile Inspector](https://marinecharts.io/tools/vector-tile-inspector) - Free in-browser viewer for MVT and PMTiles: load
+  a tile URL and inspect layers, features and properties on a MapLibre map.
 - [Vector Tile Lab](https://github.com/spider-hand/vector-tile-lab) - An interactive sandbox to tune vector tiles.
 - [QGIS2VectorTiles](https://gallpeters.github.io/QGIS2VectorTiles/) - An end-to-end QGIS plugin that exports styled projects into a complete, efficient MapLibre package (tiles, style sheets, sprites, glyphs, and a ready-to-use web viewer) with tight data-style coupling, guaranteeing the output contains only the required data and styling.
 - [MapLibre MCP Server](https://github.com/CodeStorm-Hub/maplibre_mcp) - All-in-One Model Context Protocol (MCP) server for MapLibre WebGL, Native C++, Flutter widgets, PMTiles archives, and Martin Rust tile servers.
 - [Map Studio](https://devenzi.com/map-studio.html) ([WordPress.org](https://wordpress.org/plugins/devenzi-map-studio/)) - Free WordPress plugin that puts MapLibre GL JS maps on OpenFreeMap tiles into any site, with a full-screen editor for places, areas and routes, a store finder and 3D buildings. No API key.
+- [GisBuilder](https://github.com/ignaciofagian/gisbuilder) - Open source web GIS app builder for MapLibre GL JS: a configuration-driven viewer with widgets and layout themes, a visual builder, and a converter for ArcGIS Web AppBuilder apps.
 
 
 ## Users
@@ -351,6 +358,7 @@ are designated with a ✅, and hosted projects with a 💙.
 - [Bike Job Board](https://bikejobboard.com) - Map and list of bicycle industry jobs worldwide, with radius and map-area search. Built with MapLibre GL JS on OpenFreeMap tiles.
 - [BinaSmart 3D Map](https://bina.et/map/) - Free 3D map of Addis Ababa, Ethiopia, in Amharic and English: 70+ landmarks modelled in 3D, terrain, voice directions, transit and pharmacies, and it works offline. Built with MapLibre GL JS, PMTiles and three.js custom layers.
 - [Cartes](https://cartes.app) — French alternative to Google Maps based on a fully open source stack
+- [Casa × Truth](https://casaxtruth.eu/en/) - Free public check of any address in Spain from official data: flood zones, noise maps, radon, seismic hazard and a 3D sun and shadow simulation of the building and its neighbours, in Spanish, English, German and Finnish. The flood and noise map is built with MapLibre GL JS on OpenFreeMap tiles, and the 3D shadows with three.js; no account.
 - [Castlemap](https://thecastlemap.com) - Interactive night-map of thousands of castles, fortresses and palaces worldwide, generated from Wikidata. Built with MapLibre GL JS on OpenFreeMap tiles; free castle dataset as GeoJSON/CSV.
 - [Climate Action Navigator](https://climate-action.heigit.org/) - Interactive dashboard that translates high-resolution geospatial data into neighborhood-level insights for targeted urban climate action.
 - [conv.earth](https://conv.earth/) - Free in-browser GIS file converter and viewer. Converts Shapefile, GeoJSON, KML, GeoPackage, GPX and more locally via WebAssembly and previews the data on a MapLibre GL JS map; files stay on the device.
@@ -373,6 +381,7 @@ are designated with a ✅, and hosted projects with a 💙.
 - [Grundradar](https://grundradar.de/) - Free German land-parcel due-diligence tool using MapLibre GL JS to combine cadastral context, official land values, planning constraints, and environmental risk checks from public data.
 - [H1DR4 Public Incident Map](https://h1dr4.dev/map) - Free map for browsing reported incidents and inspecting public case files with source-linked timelines. Uses MapLibre GL JS on OpenFreeMap tiles.
 - [Hallar](https://hallar.fi) - 3D indoor maps built on the OGC Indoor Mapping Data Format with floor-by-floor routing and 3D level transitions, opened from a QR code in the browser with no app. Built with MapLibre GL JS ([demo](https://hallar.fi/map/demo-mall?tour)).
+- [HeatmapSEO](https://heatmapseo.com) ([Code](https://github.com/BennettBlackCode/heatmapseo)) - Open-source local SEO tool that maps a business's Google Maps rank at every point on a grid as a color-coded heatmap. It is built with MapLibre GL JS on OpenFreeMap tiles.
 - [Herb Atlas](https://herbatlas.fyi) ([Code](https://github.com/tinykite/herb-atlas)) - Collaborative project mapping medicinal herb farms with a focus on sustainable + regenerative practices.
 - [HIFLD Next](https://hifld.publicenvirodata.org) ([Code](https://github.com/Public-Environmental-Data-Partners/hifld-next)) - Free catalog of US infrastructure datasets from the Homeland Infrastructure Foundation-Level Data (HIFLD) collection, maintained by Public Environmental Data Partners. Each dataset can be previewed on a MapLibre GL JS map drawn from PMTiles vector tiles and downloaded as GeoParquet; also served through OGC API - Features and an MCP server.
 - [Hory.app](https://hory.app) — Web/iOS/Android app for logging mountain summit visits, backed by a database of 350,000+ mountains worldwide. Uses MapLibre GL JS for online and offline maps.
@@ -385,6 +394,7 @@ are designated with a ✅, and hosted projects with a 💙.
 - [Lifeline](https://xls101.github.io/lifeline/) ([Code](https://github.com/xls101/lifeline)) - Free interactive 3D humanitarian globe and urban relief observatory built with MapLibre GL JS on OpenFreeMap tiles, featuring a custom WebGL casualty point cloud weighted by OpenStreetMap buildings and client-side evacuation routing; no account.
 - [Lifemap](https://lifemap.org.uk/) - Independent, non-commercial map of Office for National Statistics life expectancy and healthy life expectancy across UK councils, with 95% confidence intervals, trends, postcode lookup and a page per council. MapLibre GL JS paints a single choropleth on ONS boundaries with no basemap, in a colour-blind-safe ColorBrewer palette, beside a keyboard-accessible table view. Free, no account; open CSV/JSON downloads under the Open Government Licence.
 - [Live Atlas](https://www.liveatlas.earth) - Free interactive globe of live earthquakes, erupting volcanoes, cyclones, wildfires and tectonic plates, built on open data (EN/FR).
+- [Livelines](https://livelines.app/london/) - Free live map of every London Tube, DLR, Elizabeth line and Overground train, with positions estimated from TfL arrival predictions and a 24-hour replay of recorded days. Built with MapLibre GL JS on OpenFreeMap tiles.
 - [London Tourist Map](https://londontouristmap.com/) - Free interactive London tourist map with hidden gems, opening hours, ticket prices and themed maps. Built with MapLibre GL JS on OpenStreetMap data with Astro.
 - [Map Animation Studio](https://map-animation.com/) - Browser-based map video editor built with MapLibre GL JS, with animated travel routes, camera moves and region highlights. [Illustrated route tutorial](https://map-animation.com/guides/animate-a-route).
 - [Mapeak](https://mapeak.com) - a world wide navigation app that supports open data by uploading images to wikimedia and data to OSM. It has the fastest known map updates with offline maps which are updated on a daily bases and online maps that updates 3 times a day. It has planning capabilities, search and everything you need to enjoy the outdoors!
@@ -413,12 +423,15 @@ are designated with a ✅, and hosted projects with a 💙.
 - [OpenStreetMap Americana Style](https://github.com/osm-americana/openstreetmap-americana#openstreetmap-americana-style) - A quintessentially American map style, powered by [MapLibre](https://github.com/osm-americana/openstreetmap-americana#technology-stack)
 - [Outdoor Pitstop](https://outdoorpitstop.com/en-gb) - Benches, drinking water and public toilets for walkers and cyclists in 44 European countries, on one map built with MapLibre GL JS and OpenFreeMap tiles. Also iOS and Android apps.
 - [Paddling Spots](https://paddlingspots.com) - Platform to share paddle spots, find rentals and explore locations on the map. Uses MapLibre and ngx-maplibre-gl.
+- [Pastlas](https://pastlas.com) - Free interactive historical world atlas and static reference pages built with MapLibre GL JS: year-by-year Cliopatria borders, toggleable OpenHistoricalMap inland borders, Mapzen shaded relief, Roman roads, trade routes, and Wikidata timelines.
 - [Peripleo](https://github.com/britishlibrary/peripleo) - Reusable web map interface with configurable markers, filters, search and more. Open-source and runs on GH pages, all you need is a spreadsheet.
 - Plantaube (https://plantaube.com) – A free Webtool to create custom urban maps and site plans out of OSM-data. Optimized for Urban Planners and Architects.
 - [TectonicPlateMap.org](https://tectonicplatemap.org/) - Interactive Earth geophysics and seismology web app exploring all 52 tectonic plates (PB2002), fault boundaries, live USGS earthquakes, and active volcanoes. Built with MapLibre GL JS with offline vector tile support.
 - [Queering the Map](https://www.queeringthemap.com) ([Code](https://github.com/radical-data/queering-the-map)) - A crowd-sourced platform for anonymously pinning queer experiences on a global map.
 - [Radatlas](https://radatlas.at) - Every named cycle route in Austria on one map, with stages, elevation profiles and GPX/TCX downloads. Geometry from OpenStreetMap, terrain and base map from Austrian open government data. Built with MapLibre GL JS and PMTiles; the pitched 3D view can be flattened for riders it makes queasy, and the site meets WCAG 2.2 AA.
 - [Room TBA](https://room-tba.uplb.tools) ([Code](https://github.com/uplbtools/room-tba)) - Open-source campus room finder for a Philippine university with MapLibre GL JS, class schedules, transit routes, and offline PWA sync via PGlite.
+- [SeichiLog](https://seichilog.app/en) - Free map of real-world anime locations in Japan, with notes on each scene, directions, and walking and transit course guides in English, Japanese and Korean. Built with MapLibre GL JS on a self-hosted Protomaps PMTiles basemap (OpenStreetMap data).
+- [roughMaps](https://roughmaps.pages.dev) ([Code](https://github.com/ACoci86/roughMaps)) - Free, open-source web app that redraws any place as a hand-drawn map in many looks, from watercolor to treasure map. MapLibre GL JS with OpenFreeMap tiles supplies the map and its shapes, and Rough.js draws them. Exports PNG, SVG, PDF and plotter files.
 - [SharpMap](https://sharpmap.app/info), ultra-accurate 2D and 3D topographic mountain maps powered by MapLibre.
 - [Slopie](https://slopie.app) - Free 3D map of more than 4,000 ski resorts in 69 countries: every run and lift on the real terrain, from OpenStreetMap data via OpenSkiMap. Built with MapLibre GL JS; the iOS app shows the same map.
 - [Star Ninja](https://stars.2pm.ninja/?ref=awesome) - Free web map for planning a stargazing outing. Shows light-pollution darkness bands, a short cloud forecast and the moonless hours for any spot. Built with MapLibre GL JS on OpenFreeMap tiles.
