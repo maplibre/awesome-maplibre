@@ -124,7 +124,7 @@ are designated with a ✅, and hosted projects with a 💙.
 - [react-map-components-maplibre](https://github.com/mapcomponents/react-map-components-maplibre) - A React component framework for declarative GIS application development with demos in their [showcase](https://catalogue.mapcomponents.org/) and [docs](https://mapcomponents.github.io/react-map-components-maplibre)
 - [maplibre-react-components](https://maplibre-react-components.pentatrion.com/) - Lightweight MapLibre only binding for React.
 - [react-mapbox-gl](https://github.com/alex3165/react-mapbox-gl) - Provides a React integration.
-- [Lodge Maps](https://github.com/lodge-data/maps) - React components for MapLibre GL JS and deck.gl with timed routes, area selection and a [Boston rail replay](https://lodge-data.github.io/maps/).
+- [Lodge Maps](https://github.com/lodge-data/maps) - React components for MapLibre GL JS and deck.gl with timed routes, area selection and a [Boston rail replay](https://lodgeplatform.com/a/exapp_1f69276a9ab4911ddf00c1a19a0796af49f49b4110ada857).
 
 #### [Solid](https://www.solidjs.com/)
 
