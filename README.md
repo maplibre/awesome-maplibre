@@ -10,24 +10,28 @@ are designated with a ✅, and hosted projects with a 💙.
 ## Map Rendering
 
 - ✅ [MapLibre GL JS](https://github.com/maplibre/maplibre-gl-js) - A map SDK for rendering maps on the Web.
-- ✅ [MapLibre Native](https://github.com/maplibre/maplibre-gl-native) - A maps SDK for rendering maps on devices, in apps, and on the server.
-- 💙 [MapLibre RS](https://github.com/maplibre/maplibre-rs) - Experimental map rendering library written in Rust.
+- ✅ [MapLibre Native](https://github.com/maplibre/maplibre-native) - A maps SDK for rendering maps on devices, in apps, and on the server.
 - ✅ [MapLibre Plugins for Android](https://github.com/maplibre/maplibre-plugins-android) - A collection of plugins for MapLibre on Android; the annotation plugin is a core project.
+- ✅ [MapLibre Gestures for Android](https://github.com/maplibre/maplibre-gestures-android) - Detects and handles user gestures on an Android device; used by MapLibre Native for Android.
+- 💙 [MapLibre RS](https://github.com/maplibre/maplibre-rs) - Experimental map rendering library written in Rust.
+- 💙 [Navara](https://github.com/maplibre/navara) - Extensible 3D map engine for a wide range of GIS data, from satellite imagery and terrain to 3D models.
+- 💙 [mln-rs](https://github.com/maplibre/mln-rs) - A Rust port of MapLibre Native.
 - [Ortho Earth](https://github.com/kenjiyoshidahome2026-bit/ortho-earth) - Renders MapLibre styles on an always-spherical WebGPU/WebGL2 globe, with an Equal Earth flat map.
 
 ## Map Styling
 
 - ✅ [MapLibre style specification](https://github.com/maplibre/maplibre-style-spec) - The MapLibre Style Specification, a JSON-based format for styling maps.
+- ✅ [MapLibre Tile specification](https://github.com/maplibre/maplibre-tile-spec) - MapLibre Tile (MLT), a next-generation vector tile format.
 - [Expressive](https://github.com/falseinput/expressive) - A DSL that compiles to MapLibre style JSON, with variables, color functions, zoom curves and imports. [demo](https://falseinput.github.io/expressive/)
 - [maplibre-expr](https://github.com/builtbyfield/maplibre-expr) - Type-safe MapLibre style expressions for TypeScript, so a broken expression shows up in your editor or your tests, not as a missing layer on the map. [demo](https://builtbyfield.github.io/maplibre-expr/)
 
 ### Style Editors
 
 - 💙 [Maputnik](https://github.com/maplibre/maputnik) - A visual style editor for MapLibre GL JS. Hosted at [maplibre.org/maputnik](https://maplibre.org/maputnik)
-- [Maputnik inline](https://github.com/marucjmar/maputnik-inline-plugin) - Inline [Maputnik](https://github.com/maplibre/maputnik) style editor control.
-- [MapPoster](https://mapposter.xyz/) - A custom city map editor that uses MapLibre GL JS for artistic themes.
-- [Theme](https://github.com/lhapaipai/maplibre-theme) - Custom themes for your MapLibre GL Js Web app. [demo](https://maplibre-theme.pentatrion.com/)
 - [MapLibre VSCode Extension](https://github.com/Kanahiro/maplibre-vscode-extension) - VSCode Extension for viewing/editing MapLibre Style.
+- [MapPoster](https://mapposter.xyz/) - A custom city map editor that uses MapLibre GL JS for artistic themes.
+- [Maputnik inline](https://github.com/marucjmar/maputnik-inline-plugin) - Inline [Maputnik](https://github.com/maplibre/maputnik) style editor control.
+- [Theme](https://github.com/lhapaipai/maplibre-theme) - Custom themes for your MapLibre GL Js Web app. [demo](https://maplibre-theme.pentatrion.com/)
 
 ### Font Glyph Generation
 
@@ -36,8 +40,8 @@ are designated with a ✅, and hosted projects with a 💙.
 
 ### Sprite Generation
 
-- [Spreet](https://github.com/flother/spreet) - Spreet is a command-line tool that creates a spritesheet (aka texture atlas) from a directory of SVG images.
 - [Figmasset](https://github.com/stamen/figmasset) - Figmasset is a tool to facilitate bulk-loading assets from Figma into a JavaScript application.
+- [Spreet](https://github.com/flother/spreet) - Spreet is a command-line tool that creates a spritesheet (aka texture atlas) from a directory of SVG images.
 - [Sprite One](https://www.npmjs.com/package/@unvt/sprite-one) - Generate sprite image and json without Mapnik.
 
 ## Navigation & Directions
@@ -54,7 +58,7 @@ are designated with a ✅, and hosted projects with a 💙.
 ### Flutter
 
 - 💙 [flutter-maplibre-gl](https://github.com/maplibre/flutter-maplibre-gl) - Bindings for Flutter on Android, iOS and Web, on pub.dev at [pub.dev/packages/maplibre_gl](https://pub.dev/packages/maplibre_gl)
-- [flutter-maplibre](https://github.com/josxha/flutter-maplibre) - A fresh, modern take on Flutter bindings for MapLibre Native.
+- 💙 [flutter-maplibre](https://github.com/maplibre/flutter-maplibre) - A fresh, modern take on Flutter bindings for MapLibre Native.
 
 ### React Native
 
@@ -66,16 +70,16 @@ are designated with a ✅, and hosted projects with a 💙.
 
 ### Jetpack Compose or Compose Multiplatform
 
-- 💙 [MapLibre Compose](https://github.com/sargunv/maplibre-compose) - a Compose Multiplatform library to add interactive vector tile maps to your Android and iOS app.
-- [Ramani Maps](https://github.com/ramani-maps/ramani-maps) - A Jetpack Compose library to manipulate maps on Android.
+- 💙 [MapLibre Compose](https://github.com/maplibre/maplibre-compose) - a Compose Multiplatform library to add interactive vector tile maps to your Android and iOS app.
 - [MapLibre Compose Playground](https://github.com/Rallista/maplibre-compose-playground) - A Jetpack Compose library that takes inspiration from Ramani, but leans towards API similarity with the SwiftUI DSL and de-emphasizes drawing/editing.
+- [Ramani Maps](https://github.com/ramani-maps/ramani-maps) - A Jetpack Compose library to manipulate maps on Android.
 - [SKAMIR Maps](https://github.com/skamirmaps/skamirmaps) - Kotlin Multiplatform wrapper for MapLibre Native
 
 ### Python
 
-- [py-maplibregl](https://github.com/eoda-dev/py-maplibregl) - Python bindings for MapLibre GL JS with docs [eoda-dev.github.io/py-maplibregl](https://eoda-dev.github.io/py-maplibregl/) and examples [eoda-dev.github.io/py-maplibregl/examples/road_safety](https://eoda-dev.github.io/py-maplibregl/examples/road_safety/).
 - [leafmap](https://github.com/opengeos/leafmap/) - A python package that sups the MapLibre mapping backend with docs [leafmap.org](https://leafmap.org) and examples [leafmap.org/maplibre/overview](https://leafmap.org/maplibre/overview)
 - [plotly.py](https://plotly.com/python/maps/) - Create analytical geospatial figures with MapLibre GL JS in python.
+- [py-maplibregl](https://github.com/eoda-dev/py-maplibregl) - Python bindings for MapLibre GL JS with docs [eoda-dev.github.io/py-maplibregl](https://eoda-dev.github.io/py-maplibregl/) and examples [eoda-dev.github.io/py-maplibregl/examples/road_safety](https://eoda-dev.github.io/py-maplibregl/examples/road_safety/).
 
 ### Qt (C++)
 
@@ -88,6 +92,11 @@ are designated with a ✅, and hosted projects with a 💙.
 ### Rust
 
 - 💙 [maplibre-native-rs](https://github.com/maplibre/maplibre-native-rs) - Rust bindings for MapLibre Native
+- 💙 [maplibre-native-slint](https://github.com/maplibre/maplibre-native-slint) - MapLibre Native integration for the Slint UI toolkit.
+
+### C
+
+- 💙 [maplibre-native-ffi](https://github.com/maplibre/maplibre-native-ffi) - Experimental C API for MapLibre Native, for low-level language bindings and host integrations.
 
 ### JavaScript
 
@@ -103,8 +112,8 @@ are designated with a ✅, and hosted projects with a 💙.
 
 #### [Echarts](https://echarts.apache.org/en/index.html)
 
-- [echartslayer](https://github.com/lzxue/echartLayer) - Provides an echarts integration.
 - [@naivemap/maplibre-gl-echarts-layer](https://www.naivemap.com/map-gl-layers/api/maplibre-gl-echarts-layer/) - Integrate Apache ECharts' Lines and Scatter charts.
+- [echartslayer](https://github.com/lzxue/echartLayer) - Provides an echarts integration.
 
 #### [Elm](https://elm-lang.org)
 
@@ -120,11 +129,11 @@ are designated with a ✅, and hosted projects with a 💙.
 
 #### [React](https://react.dev/)
 
-- [react-map-gl](https://visgl.github.io/react-map-gl/docs/get-started#using-with-a-compatible-fork) - A suite of React components for mapbox-gl, maplibre-gl or compatible libraries
-- [react-map-components-maplibre](https://github.com/mapcomponents/react-map-components-maplibre) - A React component framework for declarative GIS application development with demos in their [showcase](https://catalogue.mapcomponents.org/) and [docs](https://mapcomponents.github.io/react-map-components-maplibre)
-- [maplibre-react-components](https://maplibre-react-components.pentatrion.com/) - Lightweight MapLibre only binding for React.
-- [react-mapbox-gl](https://github.com/alex3165/react-mapbox-gl) - Provides a React integration.
 - [Lodge Maps](https://github.com/lodge-data/maps) - React components for MapLibre GL JS and deck.gl with timed routes, area selection and a [Boston rail replay](https://lodgeplatform.com/a/exapp_1f69276a9ab4911ddf00c1a19a0796af49f49b4110ada857).
+- [maplibre-react-components](https://maplibre-react-components.pentatrion.com/) - Lightweight MapLibre only binding for React.
+- [react-map-components-maplibre](https://github.com/mapcomponents/react-map-components-maplibre) - A React component framework for declarative GIS application development with demos in their [showcase](https://catalogue.mapcomponents.org/) and [docs](https://mapcomponents.github.io/react-map-components-maplibre)
+- [react-map-gl](https://visgl.github.io/react-map-gl/docs/get-started#using-with-a-compatible-fork) - A suite of React components for mapbox-gl, maplibre-gl or compatible libraries
+- [react-mapbox-gl](https://github.com/alex3165/react-mapbox-gl) - Provides a React integration.
 
 #### [Solid](https://www.solidjs.com/)
 
@@ -132,10 +141,10 @@ are designated with a ✅, and hosted projects with a 💙.
 
 #### [Svelte](https://svelte.dev)
 
-- [sveltekit-maplibre-boilerplate](https://github.com/watergis/sveltekit-maplibre-boilerplate) - A preconfigured template repository develop a MapLibre application in svelte/sveltekit.
 - [svelte-maplibre](https://github.com/dimfeld/svelte-maplibre) - Provides a Svelte integration.
 - [svelte-maplibre-components](https://github.com/watergis/svelte-maplibre-components) - A set of maplibre plugins to integrate with svelte/sveltekit. The repository consists of various useful plugins such as ex plugin, legend plugin, measure plugin, attribute table plugin, tour plugin, etc.
 - [svelte-maplibre-gl](https://github.com/MIERUNE/svelte-maplibre-gl) - Svelte (v5) component wrapping MapLibre GL JS to provide declarative handling of GL JS through familiar API.
+- [sveltekit-maplibre-boilerplate](https://github.com/watergis/sveltekit-maplibre-boilerplate) - A preconfigured template repository develop a MapLibre application in svelte/sveltekit.
 
 #### [VueJS](https://vuejs.org/)
 
@@ -158,41 +167,40 @@ are designated with a ✅, and hosted projects with a 💙.
 
 - 💙 [maplibre-gl-compare](https://github.com/maplibre/maplibre-gl-compare) - Enables users to compare two maps by swiping left and right.
 - [Gauge Legend](https://github.com/AbelVM/gauge_legend) - Dynamic gauge legend for MapLibre GL JS
+- [location-picker](https://github.com/cyphercodes/location-picker) - A form field for picking one point: the user pans the map under a fixed pin and the form submits its latitude/longitude. Web component and class with a MapLibre GL JS provider (bring your own `maplibre-gl`). [docs](https://github.com/cyphercodes/location-picker/blob/master/docs/providers.md#maplibre)
+- [map-gl-style-switcher](https://github.com/muimsd/map-gl-style-switcher) - A customizable style switcher control for MapLibre GL JS, also has a `react-map-gl` wrapper.
 - [mapbox-gl-controls](https://github.com/bravecow/mapbox-gl-controls) - Adds controls for a ruler, style inspector, localization, and style switcher.
 - [mapbox-gl-draw](https://github.com/mapbox/mapbox-gl-draw) - Adds support for drawing and editing features on maps.
-- [mapbox-gl-elevation](https://github.com/watergis/mapbox-gl-elevation) - Adds a control to retrieve altitude from terrain RGB tilesets.
 - [mapbox-gl-infobox](https://github.com/el/infobox-control) - Adds a control to display an infobox or a gradient.
-- [mapbox-gl-legend](https://github.com/watergis/mapbox-gl-legend) - Adds a control that shows a legend generated from the map style.
 - [mapbox-gl-valhalla](https://github.com/watergis/mapbox-gl-valhalla) - Adds a control to provide isochrone features from valhalla server.
-- [mapboxgl-minimap](https://github.com/aesqe/mapboxgl-minimap) - Adds a control to show a miniature overview of the current map.
 - [maplibre-compass-pro](https://github.com/jedluk/maplibre-compass-pro) - old fashioned compass (with compass rose) for Maplibre GL. [demo](https://codesandbox.io/p/sandbox/peaceful-mirzakhani-tv38ck)
-- [map-gl-style-switcher](https://github.com/muimsd/map-gl-style-switcher) - A customizable style switcher control for MapLibre GL JS, also has a `react-map-gl` wrapper.
 - [maplibre-geoman](https://github.com/geoman-io/maplibre-geoman) - Plugin for drawing and editing geometry layers. [demo](https://geoman.io/demo/maplibre)
-- [maplibre-preload](https://github.com/AbelVM/maplibre-preload) - A tiny zero-configuration plugin for preloading tiles and smoothen the experience when using targeted movements in MapLibre GL JS.
 - [maplibre-gl-basemaps](https://github.com/ka7eh/maplibre-gl-basemaps) - A plugin for switching between raster basemaps.
+- [maplibre-gl-elevation](https://github.com/watergis/maplibre-gl-elevation) - Adds a control to retrieve altitude from terrain RGB tilesets.
 - [maplibre-gl-export](https://github.com/watergis/maplibre-gl-export) - Adds a control that exports the map as a PDF or images such as PNG, JPEG and SVG.
+- [maplibre-gl-layers-control](https://github.com/mvt-proj/maplibre-gl-layers-control) - It allows to show/hide layers, opacity control and integration with legends.
+- [maplibre-gl-legend](https://github.com/watergis/maplibre-gl-legend) - Adds a control that shows a legend generated from the map style.
 - [maplibre-gl-map-to-image](https://github.com/Willjfield/maplibre-gl-map-to-image) - Creates static image data from a map and sets it as the src of a target html image element. Similar to maplibre-gl-export but intended for use cases where you are embedding the image in a document rather than printing full page.
 - [maplibre-gl-measures](https://github.com/jdsantos/maplibre-gl-measures) - A plugin for taking measures on the map.
+- [maplibre-gl-multiple-color-draw](https://github.com/kashishgadhiya/maplibre-gl-multiple-color-draw) - Draw lines, polygons, and freehand shapes with individual colors per feature. Includes React hook, TypeScript support, and GeoJSON export. [npm](https://www.npmjs.com/package/maplibre-gl-multiple-color-draw) · [demo](https://maplibre-gl-multiple-color-draw-dem.vercel.app/)
 - [maplibre-gl-opacity](https://github.com/mug-jp/maplibre-gl-opacity) - A plugin to switch layer like Leaflet.control.layers, and update opacities. [demo](https://mug-jp.github.io/maplibre-gl-opacity/)
 - [maplibre-gl-panoramax](https://github.com/clement-igonet/maplibre-gl-panoramax) - Browse and fix [Panoramax](https://panoramax.fr) street-level imagery on any MapLibre map: federated catalog client, coverage layers with filters, sequence navigation, and orientation corrections written back to the source instance via the official API. [demo](https://clement-igonet.github.io/maplibre-gl-panoramax/docs/npm-check.html)
 - [maplibre-gl-photosphere](https://github.com/clement-igonet/maplibre-gl-photosphere) - A plugin to enter an immersive 360° photosphere anchored at a geographic point, look around (mouse, touch or keyboard), and exit back to the map. Supports Street-View-style navigation between panoramas. [demo](https://clement-igonet.github.io/maplibre-gl-photosphere/)
+- [maplibre-gl-style-flipper](https://github.com/geoglify/maplibre-gl-style-flipper) - A custom control to switch between different map styles in MapLibre GL JS.
 - [maplibre-gl-temporal-control](https://github.com/mug-jp/maplibre-gl-temporal-control) - A plugin to easily animate temporal data. [demo](https://mug-jp.github.io/maplibre-gl-temporal-control/raster.html)
+- [maplibre-label-callout](https://github.com/leoneljdias/maplibre-label-callout) - Labels with connector lines for MapLibre GL JS. [demo](https://leoneljdias.github.io/maplibre-label-callout/demo/) · [npm](https://www.npmjs.com/package/@leoneljdias/maplibre-label-callout)
+- [maplibre-pegman](https://github.com/rezw4n/maplibre-pegman) - Plugin that integrates Google Street View into any MapLibre map.
+- [maplibre-preload](https://github.com/AbelVM/maplibre-preload) - A tiny zero-configuration plugin for preloading tiles and smoothen the experience when using targeted movements in MapLibre GL JS.
+- [maplibre-transition](https://github.com/popkinj/maplibre-transition) - A plugin for smooth transitions between map styles. [demo](https://popkinj.github.io/maplibre-transition/)
+- [maplibre-ui-translations](https://github.com/spwoodcock/maplibre-ui-translations) - Community translations for the default MapLibre UI.
+- [maplibregl-minimap](https://github.com/JabSYsEmb/maplibregl-minimap) - Customizable minimap Control for maplibregl.
 - [route-snapper](https://github.com/dabreegster/route_snapper) - Draw routes and areas snapped to roads.
 - [Terra Draw](https://www.github.com/JamesLMilner/terra-draw) - The library has a MapLibre GL JS adapter to provide drawing and geometry editing functionality to the map
-- [maplibre-gl-multiple-color-draw](https://github.com/kashishgadhiya/maplibre-gl-multiple-color-draw) - Draw lines, polygons, and freehand shapes with individual colors per feature. Includes React hook, TypeScript support, and GeoJSON export. [npm](https://www.npmjs.com/package/maplibre-gl-multiple-color-draw) · [demo](https://maplibre-gl-multiple-color-draw-dem.vercel.app/)
-- [maplibregl-minimap](https://github.com/JabSYsEmb/maplibregl-minimap) - Customizable minimap Control for maplibregl.
-- [maplibre-gl-style-flipper](https://github.com/geoglify/maplibre-gl-style-flipper) - A custom control to switch between different map styles in MapLibre GL JS.
-- [maplibre-pegman](https://github.com/rezw4n/maplibre-pegman) - Plugin that integrates Google Street View into any MapLibre map.
-- [maplibre-transition](https://github.com/popkinj/maplibre-transition) - A plugin for smooth transitions between map styles. [demo](https://popkinj.github.io/maplibre-transition/)
-- [maplibre-gl-layers-control](https://github.com/mvt-proj/maplibre-gl-layers-control) - It allows to show/hide layers, opacity control and integration with legends.
-- [maplibre-label-callout](https://github.com/leoneljdias/maplibre-label-callout) - Labels with connector lines for MapLibre GL JS. [demo](https://leoneljdias.github.io/maplibre-label-callout/demo/) · [npm](https://www.npmjs.com/package/@leoneljdias/maplibre-label-callout)
-- [maplibre-ui-translations](https://github.com/spwoodcock/maplibre-ui-translations) - Community translations for the default MapLibre UI.
-- [location-picker](https://github.com/cyphercodes/location-picker) - A form field for picking one point: the user pans the map under a fixed pin and the form submits its latitude/longitude. Web component and class with a MapLibre GL JS provider (bring your own `maplibre-gl`). [docs](https://github.com/cyphercodes/location-picker/blob/master/docs/providers.md#maplibre)
 
 ## Geocoding & Search Plugins
 
-- [mapbox.photon](https://github.com/watergis/mapbox.photon) - Adds a control to provide a geocoding feature from Photon API.
 - 💙 [maplibre-gl-geocoder](https://github.com/maplibre/maplibre-gl-geocoder) - Adds a geocoder control.
+- [mapbox.photon](https://github.com/watergis/mapbox.photon) - Adds a control to provide a geocoding feature from Photon API.
 - [maplibre-search-box](https://github.com/stadiamaps/maplibre-search-box) - Adds a control for searching for places using Stadia Maps.
 - [maptiler-geocoding-control](https://github.com/maptiler/maptiler-geocoding-control) - Adds a geocoding control for searching for places using MapTiler API. [docs](https://docs.maptiler.com/sdk-js/modules/geocoding/)
 - [opengeocoding-maplibre](https://github.com/Mokto/opengeocoding-maplibre) - Adds address search and free autocomplete from OpenGeocoding to maplibre-gl-geocoder.
@@ -201,81 +209,81 @@ are designated with a ✅, and hosted projects with a 💙.
 
 - 💙 [MapLibre GL Leaflet](https://github.com/maplibre/maplibre-gl-leaflet) - A plugin for rendering MapLibre styles in [Leaflet](https://leafletjs.com).
 - [Americana Shield Renderer](https://www.npmjs.com/package/@americana/maplibre-shield-generator) – Renders route markers for highway systems around the world.
+- [backproj/maplibre-proj](https://github.com/willcohen/backproj) - Display MapLibre maps in any CRS supported by [PROJ](https://proj.org/), using [proj-wasm](https://github.com/willcohen/clj-proj) (PROJ transpiled to WebAssembly). [demo](https://willcohen.github.io/backproj/)
 - [deck.gl](https://github.com/visgl/deck.gl) - Adds advanced WebGL visualization layers.
 - [Diplomat](https://github.com/osm-americana/diplomat/) – Automatically localizes the map into the user’s language.
 - [flowmap.blue](https://github.com/ilyabo/flowmap.blue) - Render a geographic flow map visualization from a spreadsheet published on Google Sheets.
+- [geogrid-maplibre-gl](https://github.com/falseinput/geogrid-maplibre-gl) - Renders customizable graticule (geographic grid).
 - [H3J / H3T](https://github.com/INSPIDE/h3j-h3t) - Light [H3](https://h3geo.org/) data formats for client side geometry generation and rendering using MapLibre GL JS
 - [L7-maplibre-gl](https://github.com/antvis/l7) - Adds large-scale WebGL-powered geospatial data visualization framework to maplibre-gl.[demo](https://l7.antv.antgroup.com/examples/map/map/#maplibre)
 - [mapbox-gl-language](https://github.com/mapbox/mapbox-gl-language/) - Automatically localizes the map into the user’s language.
 - [mapbox-gl-rtl-text](https://github.com/mapbox/mapbox-gl-rtl-text) - Adds right-to-left text support.
-- [maplibre-gl-complex-text](https://github.com/wipfli/maplibre-gl-complex-text) - Adds support for some complex scripts including Khmer and Devanagari.
 - [mapbox-gl-traffic](https://github.com/mapbox/mapbox-gl-traffic) - Hide and show traffic layers on your map with an optional toggle button.
 - [maplibre-adiff-viewer](https://github.com/OSMCha/maplibre-adiff-viewer/) – Visualizes OpenStreetMap augmented diffs.
 - [maplibre-contour](https://github.com/onthegomap/maplibre-contour) - Renders contour lines from raster DEM tiles in MapLibre GL JS.
+- [maplibre-contourmap](https://github.com/AbelVM/maplibre-contourmap) - Renders contour lines from vector sources in MapLibre GL JS. [demo](https://abelvm.github.io/maplibre-contourmap/example/)
+- [maplibre-gl-complex-text](https://github.com/wipfli/maplibre-gl-complex-text) - Adds support for some complex scripts including Khmer and Devanagari.
 - [maplibre-gl-dates](https://github.com/OpenHistoricalMap/maplibre-gl-dates/) – Filters a time-enabled map by date. Optimized for OpenHistoricalMap vector tiles.
+- [maplibre-gl-lanes](https://github.com/c0nsumer/maplibre-gl-lanes) - Draws routes that share paths as ordered parallel lanes, the transit-map look, with crossing minimization, smooth junctions, and constant pixel spacing at every zoom. [demo](https://c0nsumer.github.io/maplibre-gl-lanes/)
+- [maplibre-gl-mask-plugin](https://codeberg.org/mguihal/maplibre-gl-mask-plugin) - Renders a mask around a geojson feature in MapLibre GL JS. [demo](https://mguihal.codeberg.page/maplibre-gl-mask-plugin)
+- [maplibre-gl-teritorio-cluster](https://github.com/teritorio/maplibre-gl-teritorio-cluster) - Clustering plugin implementing a MapLibre GL Layer with configurable HTML clustering renderer and support of events.
 - [maplibre-gl-vector-text-protocol](https://github.com/jimmyrocks/maplibre-gl-vector-text-protocol) - Supports `CSV`, `TSV`, `Topojson`, `KML`, `GPX`, and `TCX` formats using the addProtocol feature.
-- [geogrid-maplibre-gl](https://github.com/falseinput/geogrid-maplibre-gl) - Renders customizable graticule (geographic grid).
+- [maplibre-glass-css](https://github.com/corb555/maplibre-glass-css) - A glass UI theme for standard MapLibre controls.
 - [maplibre-gleo](https://gitlab.com/IvanSanchez/maplibre-gleo) - Adds symbols using the "gleo" WebGL map rendering library.
 - [maplibre-image-plugins](https://github.com/lucaswoj/maplibre-image-plugins) - Animated icons from GIF, animated WebP, APNG, or AVIF files, plus a pulsing location dot, rendered on the GPU via `StyleImageWebGLData`. [demo](https://lucaswoj.github.io/maplibre-image-plugins/)
-- [maplibre-contourmap](https://github.com/AbelVM/maplibre-contourmap) - Renders contour lines from vector sources in MapLibre GL JS. [demo](https://abelvm.github.io/maplibre-contourmap/example/)
-- [maplibre-three-plugin](https://github.com/dvt3d/maplibre-three-plugin) - A bridge plugin that cleverly connects MapLibre GL JS with Three.js, enabling developers to implement 3D rendering and animation on maps.
-- [maplibre-gl-teritorio-cluster](https://github.com/teritorio/maplibre-gl-teritorio-cluster) - Clustering plugin implementing a MapLibre GL Layer with configurable HTML clustering renderer and support of events.
-- [maplibre-glass-css](https://github.com/corb555/maplibre-glass-css) - A glass UI theme for standard MapLibre controls.
 - [maplibre-merge-protocol](https://github.com/indus/maplibre-merge-protocol) - A custom protocol for merging geometry with attributes from multiple tilesets in MapLibre. [demo](https://maplibre-merge-protocol.js.org/)
-- [backproj/maplibre-proj](https://github.com/willcohen/backproj) - Display MapLibre maps in any CRS supported by [PROJ](https://proj.org/), using [proj-wasm](https://github.com/willcohen/clj-proj) (PROJ transpiled to WebAssembly). [demo](https://willcohen.github.io/backproj/)
-- [maplibre-gl-mask-plugin](https://codeberg.org/mguihal/maplibre-gl-mask-plugin) - Renders a mask around a geojson feature in MapLibre GL JS. [demo](https://mguihal.codeberg.page/maplibre-gl-mask-plugin)
-- [maplibre-gl-lanes](https://github.com/c0nsumer/maplibre-gl-lanes) - Draws routes that share paths as ordered parallel lanes, the transit-map look, with crossing minimization, smooth junctions, and constant pixel spacing at every zoom. [demo](https://c0nsumer.github.io/maplibre-gl-lanes/)
+- [maplibre-three-plugin](https://github.com/dvt3d/maplibre-three-plugin) - A bridge plugin that cleverly connects MapLibre GL JS with Three.js, enabling developers to implement 3D rendering and animation on maps.
 
 ## Layer Types Plugins
 
+- [@naivemap/maplibre-gl-image-layer](https://www.naivemap.com/map-gl-layers/api/maplibre-gl-image-layer/) - A versatile layer for displaying georeferenced images with various projections (using proj4js) on the map.
 - [Allmaps Maplibre](https://github.com/allmaps/allmaps/tree/main/packages/maplibre) - A package for displaying georeferenced [IIIF](https://iiif.io/) images by loading [Georeference Annotations](https://preview.iiif.io/api/georef/extension/georef/) and using WebGL to transform and overlay the images on their correct geographical position.
+- [esri-gl](https://github.com/muimsd/esri-gl) - A module for making it easier to use Esri services in MapLibre GL JS, alternative to esri-leaflet for WebGL.
 - [mapbox-exif-layer](https://github.com/zwang-geog/mapbox-exif-layer) - Custom layers for wind particles from JPEG or GeoTIFF, smooth non-blocky weather display, and small whole-file GeoTIFF preview; MapLibre globe supported. [demo](https://www.mapbox-exif-layer.com/maplibre-gl-js-globe-projection-demo/index.html)
 - [mapbox-gl-arcgis-featureserver](https://github.com/rowanwins/mapbox-gl-arcgis-featureserver) - A library for retrieving features from an ArcGIS FeatureServer or MapServer. This library makes tiled requests rather than simply requesting every feature.
 - [mapbox-gl-esri-sources](https://github.com/frontiersi/mapbox-gl-esri-sources) - A library for making it easier to use Esri services in MapLibre GL JS. Supports Esri Map Services (dynamic & tiled), Esri Vector Tile Services & Esri Vector Basemap Styles.
-- [esri-gl](https://github.com/muimsd/esri-gl) - A module for making it easier to use Esri services in MapLibre GL JS, alternative to esri-leaflet for WebGL.
 - [mapbox-gl-flatgeobuf](https://github.com/rowanwins/mapbox-gl-flatgeobuf) - A library for retrieving features from FlatGeobuf file using a tiled approach. Compatible with MapLibre GL JS and Mapbox GL JS.
 - [mapbox-gl-ogc-feature-collection](https://github.com/mkeller3/mapbox-gl-ogc-feature-collection) - A small package for requesting geojson from an OGC Feature API endpoint to serve tiles in MapBox/MapLibre.
 - [maplibre-cog-protocol](https://github.com/geomatico/maplibre-cog-protocol) - Custom protocol to load Cloud Optimized GeoTIFFs (COG) in Maplibre GL JS.
-- [maplibre-gl-lidar](https://github.com/opengeos/maplibre-gl-lidar) - A MapLibre GL JS plugin for rendering LIDAR point cloud data.
 - [maplibre-gl-dot-density](https://github.com/zwang-geog/maplibre-gl-dot-density) - Custom dot density layer painting 1-pixel dots inside polygon vector tiles (PMTiles or XYZ), so populated places look lit and sparsely populated places look dim. [demo](https://zwang-geog.github.io/maplibre-gl-dot-density/)
+- [maplibre-gl-lidar](https://github.com/opengeos/maplibre-gl-lidar) - A MapLibre GL JS plugin for rendering LIDAR point cloud data.
 - [maplibre-gl-pie-charts](https://github.com/zwang-geog/maplibre-gl-pie-charts) - Custom layer drawing one pie or donut chart per feature from 2 to 8 numeric attributes, for comparing share patterns across geographic units. [demo](https://zwang-geog.github.io/maplibre-gl-pie-charts/demos/us-education/)
-- [maplibre-landmarks](https://github.com/am2222/maplibre-landmarks) - 3D [Open Landmarks](https://open-landmarks.benmaps.fr) models, real roof shapes, trees, volumetric fog and clouds, rain, snow, animated water and power lines, rendered with [three.js](https://threejs.org) as custom layers. [demo](https://am2222.github.io/maplibre-landmarks/demo/)
 - [maplibre-google-maps](https://github.com/traccar/maplibre-google-maps) - A library for integrating Google Maps as raster layers into MapLibre GL JS. It uses the new Google Map Tiles API.
+- [maplibre-landmarks](https://github.com/am2222/maplibre-landmarks) - 3D [Open Landmarks](https://open-landmarks.benmaps.fr) models, real roof shapes, trees, volumetric fog and clouds, rain, snow, animated water and power lines, rendered with [three.js](https://threejs.org) as custom layers. [demo](https://am2222.github.io/maplibre-landmarks/demo/)
 - [ol-maplibre-layer](https://github.com/geoblocks/ol-maplibre-layer) - Render a MapLibre GL JS map as an [OpenLayers](https://openlayers.org/) layer.
 - [PMTiles for MapLibre](https://github.com/protomaps/PMTiles/tree/main/js) - A library that uses addProtocol to read PMTIles. a single-file format for hosting tilesets without a server or API, just S3 or other storage providers.
 - [s57-parser](https://github.com/devladpopov/s57-parser/tree/master/packages/maplibre) - Parses S-57 and S-101 nautical charts (ENC `.000` files) in the browser and adds them to the map as GeoJSON layers or as an S-52 styled canvas layer. [demo](https://devladpopov.github.io/s57-parser/maplibre.html)
-- [@naivemap/maplibre-gl-image-layer](https://www.naivemap.com/map-gl-layers/api/maplibre-gl-image-layer/) - A versatile layer for displaying georeferenced images with various projections (using proj4js) on the map.
 - [veritiles](https://github.com/guillaumemichel/veritiles) - Verified [PMTiles](https://github.com/protomaps/PMTiles) from untrusted static hosting [demo](https://guillaumemichel.github.io/ipfs-pmtiles-demo/)
 
 ## Utility Libraries
 
 - [@honua/sdk-js](https://github.com/honua-io/honua-sdk-js) - Typed multi-protocol data client for MapLibre: query ArcGIS/Esri GeoServices, OGC API, WFS, WMS, OData, and GeoParquet services and mount results as MapLibre sources, plus an ArcGIS-to-MapLibre migration codemod. [demo](https://honua-io.github.io/honua-sdk-js/guides/quickstart.html)
 - [expression-jamsession](https://github.com/mapbox/expression-jamsession/) - Converts [Mapbox Studio formulas](https://www.mapbox.com/help/studio-manual-styles/#use-a-formula) into [expressions](https://maplibre.org/maplibre-style-spec/expressions/).
+- [geojson-map-fit-mercator](https://github.com/tjdavey/geojson-map-fit-mercator) - Finds the optimal bearing, zoom and center point for fitting a set of GeoJSON features in a Mapbox GL or MapLibre GL viewport. [demo](https://tjdavey.github.io/geojson-map-fit-mercator/#preview)
+- [map-gl-offline](https://github.com/muimsd/map-gl-offline) - A TypeScript-compatible npm package for MapLibre GL JS that enables comprehensive offline storage and usage of vector/raster tiles.
 - [mapbox-choropleth](https://github.com/stevage/mapbox-choropleth) - Create a choropleth layer from a CSV source and a geometry source.
+- [mapbox-expr-lang](https://github.com/amine-a11/mapbox-expr-lang) - A small language that compiles readable code into Mapbox/MapLibre expressions. [playground](https://amine-a11.github.io/mapbox-expr-lang/playground)
 - [mapbox-gl-layer-groups](https://github.com/mapbox/mapbox-gl-layer-groups) - Manages layer groups.
 - [mapbox-gl-sync-move](https://github.com/mapbox/mapbox-gl-sync-move) - Syncs movement between multiple maps.
 - [mapbox-gl-utils](https://github.com/stevage/map-gl-utils) - Manage layers, sources, and properties with syntactic sugar and convenience functions.
-- [Styl](https://github.com/navidnabavi/styl) - A fast, opinionated linter, validator, and formatter for Mapbox GL and MapLibre GL style JSON files, written in Rust
-- [map-gl-offline](https://github.com/muimsd/map-gl-offline) - A TypeScript-compatible npm package for MapLibre GL JS that enables comprehensive offline storage and usage of vector/raster tiles.
+- [Maperture](https://github.com/stamen/maperture) - A web application for comparing webmap styles.
+- [maplibre-gl-video-export](https://github.com/bjperson/maplibre-gl-video-export) - Export map animations to videos (WebM VP9, MP4 H.264) with preset animations, waypoints, and geographic constraints.
+- [maplibre-legend](https://github.com/mvt-proj/maplibre-legend) - Legends generator from a style.json developed in Rust. [crate](https://crates.io/crates/maplibre-legend)
 - [maplibregl-mapbox-request-transformer](https://github.com/rowanwins/maplibregl-mapbox-request-transformer) - This library provides a request transforming function enabling the consumption of MapboxGL Styles in MapLibreGL.
 - [maplibregl-theme](https://github.com/lhapaipai/maplibre-theme) - Custom themes for your MapLibre GL Web app. [Theme customizer](https://maplibre-theme.pentatrion.com/)
 - [simplespec-to-gl-style](https://github.com/mapbox/simplespec-to-gl-style) - Converts GeoJSON styles with [simplestyle-spec](https://github.com/mapbox/simplestyle-spec/) to a MapLibre GL Style.
-- [turf](https://turfjs.org/) - provides advanced geospatial analysis tools.
-- [Maperture](https://github.com/stamen/maperture) - A web application for comparing webmap styles.
-- [geojson-map-fit-mercator](https://github.com/tjdavey/geojson-map-fit-mercator) - Finds the optimal bearing, zoom and center point for fitting a set of GeoJSON features in a Mapbox GL or MapLibre GL viewport. [demo](https://tjdavey.github.io/geojson-map-fit-mercator/#preview)
-- [maplibre-legend](https://github.com/mvt-proj/maplibre-legend) - Legends generator from a style.json developed in Rust. [crate](https://crates.io/crates/maplibre-legend)
-- [maplibre-gl-video-export](https://github.com/bjperson/maplibre-gl-video-export) - Export map animations to videos (WebM VP9, MP4 H.264) with preset animations, waypoints, and geographic constraints.
-- [mapbox-expr-lang](https://github.com/amine-a11/mapbox-expr-lang) - A small language that compiles readable code into Mapbox/MapLibre expressions. [playground](https://amine-a11.github.io/mapbox-expr-lang/playground)
 - [Stipple](https://github.com/francoisbl/stipple) - A library with an [interactive playground](https://stipple.pages.dev/) for generating hatches, dots, grids, crosshatches, text and custom SVG fill patterns for MapLibre GL JS.
+- [Styl](https://github.com/navidnabavi/styl) - A fast, opinionated linter, validator, and formatter for Mapbox GL and MapLibre GL style JSON files, written in Rust
+- [turf](https://turfjs.org/) - provides advanced geospatial analysis tools.
 
 
 ## Development Tools Plugins
 
-- [mapbox-gl-framerate](https://github.com/mapbox/mapbox-gl-framerate) - A frame rate control to evaluate map rendering performance.
-- [mapbox-gl-fps](https://github.com/MazeMap/mapbox-gl-fps) - A frames-per-seconds GUI control and measurer with statistic report output.
-- [mapgrab](https://mapgrab.github.io/) - A tool for creating end-to-end (e2e) map tests using popular testing frameworks like Playwright, Cypress, and Selenium.
-- [maplibre-gl-inspect](https://github.com/acalcutt/maplibre-gl-inspect) - Adds an inspect control to view vector source features and properties.
+- 💙 [maplibre-gl-inspect](https://github.com/maplibre/maplibre-gl-inspect) - Adds an inspect control to view vector source features and properties.
 - [geowright](https://github.com/geowright/geowright) - Grey-box Playwright testing for MapLibre canvas maps: query rendered features by layer and id, assert on them, and click or drag through real input. [docs](https://geowright.dev) · [npm](https://www.npmjs.com/package/geowright)
+- [mapbox-gl-fps](https://github.com/MazeMap/mapbox-gl-fps) - A frames-per-seconds GUI control and measurer with statistic report output.
+- [mapbox-gl-framerate](https://github.com/mapbox/mapbox-gl-framerate) - A frame rate control to evaluate map rendering performance.
+- [mapgrab](https://mapgrab.github.io/) - A tool for creating end-to-end (e2e) map tests using popular testing frameworks like Playwright, Cypress, and Selenium.
 
 <!-- [JAVASCRIPT-PLUGINS]:END -->
 
@@ -286,8 +294,8 @@ are designated with a ✅, and hosted projects with a 💙.
 - [**Azure Maps**](https://azure.microsoft.com/en-us/products/azure-maps)
 - [DeltaBreen](https://maps.deltabreen.eu/) - Hosted OpenStreetMap vector and raster tiles with MapLibre styles, a style designer, geocoding and routing.
 - [Esri](https://developers.arcgis.com/maplibre-gl-js/)
-- [Geofabrik](https://www.geofabrik.de/maps/vectortiles.html)
 - [Geoapify](https://www.geoapify.com/map-tiles/)
+- [Geofabrik](https://www.geofabrik.de/maps/vectortiles.html)
 - [HERE](https://www.here.com/docs/bundle/vector-tile-api-developer-guide/page/README.html)
 - [**JawgMaps**](https://www.jawg.io/)
 - [LatLng](https://www.latlng.work/free-maps-api/) - MapLibre-compatible OSM vector tiles, map styles, and static maps.
@@ -313,8 +321,8 @@ are designated with a ✅, and hosted projects with a 💙.
 - [Seascape](https://openwaters.io/charts/seascape) - Open source global bathymetry tiles with a ready-made nautical style.
 - [Stadia Maps](https://stadiamaps.com/)
 - [TomTom](https://www.tomtom.com/products/maps/)
-- [Tuiles en Liberté](https://tuiles.enliberte.fr/)
 - [Tracestrack Maps](https://tracestrack.com/)
+- [Tuiles en Liberté](https://tuiles.enliberte.fr/)
 - [Versatiles](https://versatiles.org/) - Free vector tile provider based on the [shortbread](https://shortbread-tiles.org/) specification
 
 **In bold**: Members of the [MapLibre Sponsorship Program](https://maplibre.org/sponsors/)
@@ -322,30 +330,40 @@ are designated with a ✅, and hosted projects with a 💙.
 ## Tile Servers
 
 - 💙 [Martin](https://github.com/maplibre/martin) - A PostGIS, MBtiles and PMtiles tile server with support for tile generation and mbtiles tooling.
-- [Headless Node Renderer](https://github.com/ConservationMetrics/mapgl-tile-renderer) - Headless Node.js MapGL renderer for generating MBTiles with styled raster tiles.
+- [BBOX Server](https://github.com/bbox-services/bbox) OGC API compliant (features, maps, assets, processes, routing) server written in Rust.
 - [chiitiler](https://github.com/Kanahiro/chiitiler) - chiitiler - "Tiny MapLibre Server" is alternative to Tileserver GL, designed to runs on serverless infrastructures. [demo](https://spatialty-io.github.io/chiitiler-demo/)
+- [Headless Node Renderer](https://github.com/ConservationMetrics/mapgl-tile-renderer) - Headless Node.js MapGL renderer for generating MBTiles with styled raster tiles.
+- [mvt server](https://github.com/mvt-proj/mvt-rs/tree/main) A simple and high-speed vector tile server (and more) developed in Rust, using the Salvo web framework.
 - [TileServer GL](https://github.com/maptiler/tileserver-gl) - Vector tile server from MBTiles archives + server-side raster creation with MapLibre GL native.
 - [Versatiles](https://versatiles.org/) - [Node](https://github.com/versatiles-org/node-versatiles-server) and [Rust](https://github.com/versatiles-org/versatiles-rs) implementation of the versatiles tile server
-- [mvt server](https://github.com/mvt-proj/mvt-rs/tree/main) A simple and high-speed vector tile server (and more) developed in Rust, using the Salvo web framework.
-- [BBOX Server](https://github.com/bbox-services/bbox) OGC API compliant (features, maps, assets, processes, routing) server written in Rust.
 
 ## Utilities
 
-- [MapBlockly](https://mapblockly.github.io/) - MapBlockly is a simple and fun way to learn and build Map with Blockly using MapLibre.
-- [MapInventor](https://mapinventor.github.io/) - MapInventor is the visual language built on top of MapBlockly.
-- [Ultra](https://overpass-ultra.us/) - A web-based IDE for making maps with MapLibre, supporting a variety of query & file types such as Overpass, ohsome, GeoJSON, KML, and more. [docs](https://overpass-ultra.us/docs)
+- ✅ [geojson-vt](https://github.com/maplibre/geojson-vt) - Slices GeoJSON into vector tiles on the fly in the browser; used by MapLibre GL JS.
+- ✅ [vt-pbf](https://github.com/maplibre/vt-pbf) - Serializes MVT to binary protobufs in JavaScript; used by MapLibre GL JS.
+- ✅ [mvt-cpp](https://github.com/maplibre/mvt-cpp) - C++ library for decoding MVT files; used by MapLibre Native.
+- ✅ [maplibre-java](https://github.com/maplibre/maplibre-java) - GeoJSON and Turf utilities in Java; used by MapLibre Native for Android.
+- 💙 [vtvalidate](https://github.com/maplibre/vtvalidate) - Checks whether a vector tile contains valid geometries.
+- 💙 [geojson-cpp](https://github.com/maplibre/geojson-cpp) - C++ library for converting GeoJSON into geometry.hpp types.
+- 💙 [geometry.hpp](https://github.com/maplibre/geometry.hpp) - C++ geometry types.
+- 💙 [earcut4j](https://github.com/maplibre/earcut4j) - Java implementation of the earcut polygon triangulation library.
+- 💙 [Spatial K](https://github.com/maplibre/spatial-k) - Kotlin Multiplatform libraries for working with geospatial data.
+- 💙 [MapLibre Agent Skills](https://github.com/maplibre/maplibre-agent-skills) - Community-maintained agent skills that help AI coding assistants write MapLibre GL JS code.
+- [GisBuilder](https://github.com/ignaciofagian/gisbuilder) - Open source web GIS app builder for MapLibre GL JS: a configuration-driven viewer with widgets and layout themes, a visual builder, and a converter for ArcGIS Web AppBuilder apps.
 - [Libre-studio](https://github.com/BleenIT/libre-studio) - A web-based management layer for Maplibre Martin, allowing the management of map sources, sprites and font glyphs, for ready-to-use custom maps.
+- [Map Studio](https://devenzi.com/map-studio.html) ([WordPress.org](https://wordpress.org/plugins/devenzi-map-studio/)) - Free WordPress plugin that puts MapLibre GL JS maps on OpenFreeMap tiles into any site, with a full-screen editor for places, areas and routes, a store finder and 3D buildings. No API key.
+- [MapBlockly](https://mapblockly.github.io/) - MapBlockly is a simple and fun way to learn and build Map with Blockly using MapLibre.
 - [Mapforge](https://mapforge.org) - Open Source map vector layer editor with live collaboration and sharing. Uses MapLibre GL JS.
+- [MapInventor](https://mapinventor.github.io/) - MapInventor is the visual language built on top of MapBlockly.
+- [MapLibre MCP Server](https://github.com/CodeStorm-Hub/maplibre_mcp) - All-in-One Model Context Protocol (MCP) server for MapLibre WebGL, Native C++, Flutter widgets, PMTiles archives, and Martin Rust tile servers.
 - [Planisfy](https://github.com/giseity/planisfy) - Self-hostable platform layer for MapLibre workflows, including styles, vector tiles, API keys, usage tracking, jobs, routing/geocoding integrations, and map service operations.
+- [QGIS2VectorTiles](https://gallpeters.github.io/QGIS2VectorTiles/) - An end-to-end QGIS plugin that exports styled projects into a complete, efficient MapLibre package (tiles, style sheets, sprites, glyphs, and a ready-to-use web viewer) with tight data-style coupling, guaranteeing the output contains only the required data and styling.
 - [terrain-viewer](https://terrain-viewer.iconem.com/) - Explore, compare and tune terrain DTM visualization, with interactive hillshading, color-relief, contours, basemap as well as terrain analysis (slope, curvature, TPI, TRI, roughness etc) and relief visualization (Sky View Factor, openness, Local Relief Model).
 - [tilefeed](https://github.com/muimsd/tilefeed) - PostGIS vector tile pipeline — generates MBTiles via Tippecanoe with incremental updates via PostgreSQL LISTEN/NOTIFY.
 - [TileJSON vector layer zoom range check](https://kit.chcbz.net/tools/tilejson-vector-layer-zoom-check/) - Local browser preflight for vector sources: compares declared layer zoom ranges with the tileset range before using the source in a map.
+- [Ultra](https://overpass-ultra.us/) - A web-based IDE for making maps with MapLibre, supporting a variety of query & file types such as Overpass, ohsome, GeoJSON, KML, and more. [docs](https://overpass-ultra.us/docs)
 - [Vector Tile Inspector](https://marinecharts.io/tools/vector-tile-inspector) - Free in-browser viewer for MVT and PMTiles: load a tile URL and inspect layers, features and properties on a MapLibre map.
 - [Vector Tile Lab](https://github.com/spider-hand/vector-tile-lab) - An interactive sandbox to tune vector tiles.
-- [QGIS2VectorTiles](https://gallpeters.github.io/QGIS2VectorTiles/) - An end-to-end QGIS plugin that exports styled projects into a complete, efficient MapLibre package (tiles, style sheets, sprites, glyphs, and a ready-to-use web viewer) with tight data-style coupling, guaranteeing the output contains only the required data and styling.
-- [MapLibre MCP Server](https://github.com/CodeStorm-Hub/maplibre_mcp) - All-in-One Model Context Protocol (MCP) server for MapLibre WebGL, Native C++, Flutter widgets, PMTiles archives, and Martin Rust tile servers.
-- [Map Studio](https://devenzi.com/map-studio.html) ([WordPress.org](https://wordpress.org/plugins/devenzi-map-studio/)) - Free WordPress plugin that puts MapLibre GL JS maps on OpenFreeMap tiles into any site, with a full-screen editor for places, areas and routes, a store finder and 3D buildings. No API key.
-- [GisBuilder](https://github.com/ignaciofagian/gisbuilder) - Open source web GIS app builder for MapLibre GL JS: a configuration-driven viewer with widgets and layout themes, a visual builder, and a converter for ArcGIS Web AppBuilder apps.
 
 
 ## Users
@@ -469,6 +487,8 @@ are designated with a ✅, and hosted projects with a 💙.
 
 ## Demos / Examples
 
+- 💙 [MapLibre Native Android Examples](https://github.com/maplibre/maplibre-native-android-examples) - Example code for MapLibre Native on Android.
+- 💙 [MapLibre Android Auto Sample](https://github.com/maplibre/MapLibre-Android-Auto-Sample) - Sample app for using MapLibre with Android Auto and Automotive.
 - [Expo MapLibre native + web demo](https://github.com/Jaza/expo-maplibre-native-plus-web-demo) - Demo Expo app using [maplibre-react-native](https://github.com/maplibre/maplibre-react-native) for native, and falling back to [react-map-gl](https://github.com/visgl/react-map-gl) with [maplibre-gl-js](https://github.com/maplibre/maplibre-gl-js) for web.
 - [gta6-map](https://github.com/wesomitsu/gta6-map) - Neon 3D MapLibre GL JS styles with place pins and stays and food demos. [demo](https://wesomitsu.github.io/gta6-map/)
 - [Merida 3D](https://merida3d.aracena.dev/) - Interactive 2D/3D cartography and architectural atlas of Merida State powered by MapLibre GL JS, Three.js, and PMTiles on Cloudflare Workers. [case study](https://aracena.dev/en/projects/merida-3d/)
