@@ -178,6 +178,7 @@ are designated with a ✅, and hosted projects with a 💙.
 - [maplibre-gl-basemaps](https://github.com/ka7eh/maplibre-gl-basemaps) - A plugin for switching between raster basemaps.
 - [maplibre-gl-elevation](https://github.com/watergis/maplibre-gl-elevation) - Adds a control to retrieve altitude from terrain RGB tilesets.
 - [maplibre-gl-export](https://github.com/watergis/maplibre-gl-export) - Adds a control that exports the map as a PDF or images such as PNG, JPEG and SVG.
+- [maplibre-gl-floorplan](https://github.com/TaroSchenker/maplibre-gl-floorplan) - Renders multi-level RFC-7946 indoor GeoJSON floor plans (rooms, wall strokes, optional 3D wall extrusions, and labels) with a level-switcher control; maintained by [Floor Plan Drawer](https://floorplandrawer.com/).
 - [maplibre-gl-layers-control](https://github.com/mvt-proj/maplibre-gl-layers-control) - It allows to show/hide layers, opacity control and integration with legends.
 - [maplibre-gl-legend](https://github.com/watergis/maplibre-gl-legend) - Adds a control that shows a legend generated from the map style.
 - [maplibre-gl-map-to-image](https://github.com/Willjfield/maplibre-gl-map-to-image) - Creates static image data from a map and sets it as the src of a target html image element. Similar to maplibre-gl-export but intended for use cases where you are embedding the image in a document rather than printing full page.
