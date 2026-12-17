@@ -227,6 +227,7 @@ are designated with a ✅, and hosted projects with a 💙.
 - [maplibre-gl-dates](https://github.com/OpenHistoricalMap/maplibre-gl-dates/) – Filters a time-enabled map by date. Optimized for OpenHistoricalMap vector tiles.
 - [maplibre-gl-lanes](https://github.com/c0nsumer/maplibre-gl-lanes) - Draws routes that share paths as ordered parallel lanes, the transit-map look, with crossing minimization, smooth junctions, and constant pixel spacing at every zoom. [demo](https://c0nsumer.github.io/maplibre-gl-lanes/)
 - [maplibre-gl-mask-plugin](https://codeberg.org/mguihal/maplibre-gl-mask-plugin) - Renders a mask around a geojson feature in MapLibre GL JS. [demo](https://mguihal.codeberg.page/maplibre-gl-mask-plugin)
+- [maplibre-gl-shading](https://github.com/FreemapSlovakia/maplibre-gl-shading) - Combines any number of terrain shadings (hillshades, slope, aspect, curvature, sky view, contours and more) from raster DEM tiles in one layer. [demo](https://freemapslovakia.github.io/maplibre-gl-shading/)
 - [maplibre-gl-teritorio-cluster](https://github.com/teritorio/maplibre-gl-teritorio-cluster) - Clustering plugin implementing a MapLibre GL Layer with configurable HTML clustering renderer and support of events.
 - [maplibre-gl-vector-text-protocol](https://github.com/jimmyrocks/maplibre-gl-vector-text-protocol) - Supports `CSV`, `TSV`, `Topojson`, `KML`, `GPX`, and `TCX` formats using the addProtocol feature.
 - [maplibre-glass-css](https://github.com/corb555/maplibre-glass-css) - A glass UI theme for standard MapLibre controls.
