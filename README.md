@@ -24,6 +24,7 @@ are designated with a ✅, and hosted projects with a 💙.
 - ✅ [MapLibre Tile specification](https://github.com/maplibre/maplibre-tile-spec) - MapLibre Tile (MLT), a next-generation vector tile format.
 - [Expressive](https://github.com/falseinput/expressive) - A DSL that compiles to MapLibre style JSON, with variables, color functions, zoom curves and imports. [demo](https://falseinput.github.io/expressive/)
 - [maplibre-expr](https://github.com/builtbyfield/maplibre-expr) - Type-safe MapLibre style expressions for TypeScript, so a broken expression shows up in your editor or your tests, not as a missing layer on the map. [demo](https://builtbyfield.github.io/maplibre-expr/)
+- [Obsidian Map Style](https://github.com/creative-context/obsidian-map-style) - A dark basemap style for MapLibre GL JS on Protomaps tiles, designed to sit behind data. [demo](https://creative-context.github.io/obsidian-map-style/)
 
 ### Style Editors
 
