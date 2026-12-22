@@ -374,6 +374,7 @@ are designated with a ✅, and hosted projects with a 💙.
 
 - [Ace](https://bdlucas1.github.io/ace) - Free on-course golf scorecard app uses OpenStreetMap data to provide course diagrams, distances, and elevations. Runs entirely in the browser on your mobile phone using MapLibre GL JS.
 - [Adrenalin Spots](https://adrenalinspots.com) - World map of where to go kitesurfing, surfing, skiing, climbing, diving, sailing and more in each month, built with MapLibre GL JS and OpenFreeMap.
+- [AdventureLog Client](https://github.com/DesarrolloAntonio/AdventureLog-Client) - Open-source Android client for the self-hosted AdventureLog travel journal, with your places and trips on a map. Built with MapLibre Compose and OpenFreeMap tiles.
 - [ailiste](https://ailiste.app) - Free map of new builds in Cyprus: each building with its developer and every listing for it, many photographed on site with the date and the construction stage seen there, over a choropleth of asking prices per m² by district. Built with MapLibre GL JS on CARTO basemaps and Land Registry district polygons; a multilingual static Astro site.
 - [Atlas](https://www.transitatlas.fyi) - Free web map of how often transit is scheduled to run across every agency in a region, built from public transit schedule data and MapLibre GL JS.
 - [autobahn-karte.de](https://autobahn-karte.de) - Atlas of the German Autobahn network: every motorway as a strip map with kilometre posts, junctions, rest areas, EV charging and fixed speed cameras, built with MapLibre GL JS and OpenFreeMap on OpenStreetMap data.
