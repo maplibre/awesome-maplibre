@@ -201,6 +201,7 @@ are designated with a ✅, and hosted projects with a 💙.
 ## Geocoding & Search Plugins
 
 - 💙 [maplibre-gl-geocoder](https://github.com/maplibre/maplibre-gl-geocoder) - Adds a geocoder control.
+- [@mailwoman/maplibre-geocoder](https://github.com/sister-software/mailwoman/tree/main/packages/maplibre-geocoder) - Zero-React MapLibre GL JS geocoder control and typed adapter for Mailwoman, Photon, Nominatim, and offline WebAssembly backends.
 - [mapbox.photon](https://github.com/watergis/mapbox.photon) - Adds a control to provide a geocoding feature from Photon API.
 - [maplibre-search-box](https://github.com/stadiamaps/maplibre-search-box) - Adds a control for searching for places using Stadia Maps.
 - [mapricot-maplibre-geocoder](https://github.com/mapricothq/mapricot-maplibre-geocoder) - Adds address search, autocomplete, and reverse geocoding using the Mapricot API.
