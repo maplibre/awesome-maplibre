@@ -505,6 +505,7 @@ are designated with a ✅, and hosted projects with a 💙.
 - [Wynd's](https://wynds.com.au/) - Property research website in Australia with flood risk, bushfire risk and school zone maps built with MapLibre JS.
 - [XCmap.ai](https://xcmap.ai) - Free outdoor map with places to stay for campers, paragliding takeoffs, hiking trails, surf spots and animated weather layers.
 - [Yapmap](https://yapmap.cc) - Free, voice-controlled 3D world map: tap to talk and an AI guide flies the globe anywhere, drops pins, draws routes and narrates each place. Built with MapLibre GL JS 5, with deck.gl Tile3DLayer over Google Photorealistic 3D Tiles for close-up city dives. Runs in the browser, no account.
+- [Zamin Earth](https://arkan-leki.github.io/ZaminEarth/) ([Code](https://github.com/arkan-leki/ZaminEarth)) - Free, open-source live weather map of the world: five weather satellites joined in the browser, radar, ten-day forecasts, tropical storms, airport visibility and the ISS with its live video, in 16 languages. Built with MapLibre GL JS; no account and no server of its own.
 - [Zornade](https://app.zornade.com) - Italian cadastral parcel intelligence platform aggregating 15+ public data sources (hydrogeological risk, real estate prices, demographics) into a per-parcel profile covering 85 million cadastral parcels, with a free REST API. Uses MapLibre GL JS.
 
 ## Demos / Examples
