@@ -195,6 +195,7 @@ are designated with a ✅, and hosted projects with a 💙.
 - [maplibre-preload](https://github.com/AbelVM/maplibre-preload) - A tiny zero-configuration plugin for preloading tiles and smoothen the experience when using targeted movements in MapLibre GL JS.
 - [maplibre-transition](https://github.com/popkinj/maplibre-transition) - A plugin for smooth transitions between map styles. [demo](https://popkinj.github.io/maplibre-transition/)
 - [maplibre-ui-translations](https://github.com/spwoodcock/maplibre-ui-translations) - Community translations for the default MapLibre UI.
+- [maplibre-whatsapp-location](https://github.com/arabybot/maplibre-whatsapp-location) - A control that lets a visitor put a pin on their door and send the place to a WhatsApp number, plus a function that writes the map's labels in Arabic. [docs](https://arabybot.com/integrations/maplibre?lang=en)
 - [maplibregl-minimap](https://github.com/JabSYsEmb/maplibregl-minimap) - Customizable minimap Control for maplibregl.
 - [route-snapper](https://github.com/dabreegster/route_snapper) - Draw routes and areas snapped to roads.
 - [Terra Draw](https://www.github.com/JamesLMilner/terra-draw) - The library has a MapLibre GL JS adapter to provide drawing and geometry editing functionality to the map
