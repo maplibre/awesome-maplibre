@@ -268,6 +268,7 @@ are designated with a ✅, and hosted projects with a 💙.
 - [expression-jamsession](https://github.com/mapbox/expression-jamsession/) - Converts [Mapbox Studio formulas](https://www.mapbox.com/help/studio-manual-styles/#use-a-formula) into [expressions](https://maplibre.org/maplibre-style-spec/expressions/).
 - [geojson-map-fit-mercator](https://github.com/tjdavey/geojson-map-fit-mercator) - Finds the optimal bearing, zoom and center point for fitting a set of GeoJSON features in a Mapbox GL or MapLibre GL viewport. [demo](https://tjdavey.github.io/geojson-map-fit-mercator/#preview)
 - [map-gl-offline](https://github.com/muimsd/map-gl-offline) - A TypeScript-compatible npm package for MapLibre GL JS that enables comprehensive offline storage and usage of vector/raster tiles.
+- [map-track-pos](https://github.com/utilmind/map-track-pos) - Saves and restores the last map view using localStorage, the URL hash, or both. Share a center and zoom level or geographic bounds that adapt to the viewer's screen. [demo](https://map-track-pos.utilmind.com/?engine=maplibre)
 - [mapbox-choropleth](https://github.com/stevage/mapbox-choropleth) - Create a choropleth layer from a CSV source and a geometry source.
 - [mapbox-expr-lang](https://github.com/amine-a11/mapbox-expr-lang) - A small language that compiles readable code into Mapbox/MapLibre expressions. [playground](https://amine-a11.github.io/mapbox-expr-lang/playground)
 - [mapbox-gl-layer-groups](https://github.com/mapbox/mapbox-gl-layer-groups) - Manages layer groups.
