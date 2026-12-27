@@ -457,6 +457,7 @@ are designated with a ✅, and hosted projects with a 💙.
 - [On The Go Map](https://onthegomap.com) - A website for planning running and biking routes. Migrated to MapLibre
 - [OpenHistoricalMap](https://www.openhistoricalmap.org/) – collaborative project to map the history of the world in detail, powered by MapLibre with maplibre-gl-leaflet
 - [OpenStreetMap Americana Style](https://github.com/osm-americana/openstreetmap-americana#openstreetmap-americana-style) - A quintessentially American map style, powered by [MapLibre](https://github.com/osm-americana/openstreetmap-americana#technology-stack)
+- [Otto Sensei](https://www.ottosensei.com/map) - World map of open jobs by city, built with MapLibre GL JS.
 - [Outdoor Pitstop](https://outdoorpitstop.com/en-gb) - Benches, drinking water and public toilets for walkers and cyclists in 44 European countries, on one map built with MapLibre GL JS and OpenFreeMap tiles. Also iOS and Android apps.
 - [Pacha](https://pacha.ubica.dev) ([Code](https://github.com/ubica-ecuador/pacha)) - Public gallery of live spatio-temporal Grafana dashboards (transit, air quality, earthquakes, ships, city sensors) whose kepler.gl maps draw their base maps with MapLibre GL JS.
 - [Paddling Spots](https://paddlingspots.com) - Platform to share paddle spots, find rentals and explore locations on the map. Uses MapLibre and ngx-maplibre-gl.
