@@ -177,6 +177,7 @@ are designated with a ✅, and hosted projects with a 💙.
 - [maplibre-compass-pro](https://github.com/jedluk/maplibre-compass-pro) - old fashioned compass (with compass rose) for Maplibre GL. [demo](https://codesandbox.io/p/sandbox/peaceful-mirzakhani-tv38ck)
 - [maplibre-geoman](https://github.com/geoman-io/maplibre-geoman) - Plugin for drawing and editing geometry layers. [demo](https://geoman.io/demo/maplibre)
 - [maplibre-gl-basemaps](https://github.com/ka7eh/maplibre-gl-basemaps) - A plugin for switching between raster basemaps.
+- [maplibre-gl-calm-spot](https://github.com/alexadams6ix/maplibre-gl-calm-spot) - Finds a calm place on the map for a title or a place name, in a colour that can be read there (WCAG 2.2). [demo](https://alexadams6ix.github.io/maplibre-gl-calm-spot/demo/); made by the [imagera.ai Team](https://imagera.ai/).
 - [maplibre-gl-elevation](https://github.com/watergis/maplibre-gl-elevation) - Adds a control to retrieve altitude from terrain RGB tilesets.
 - [maplibre-gl-export](https://github.com/watergis/maplibre-gl-export) - Adds a control that exports the map as a PDF or images such as PNG, JPEG and SVG.
 - [maplibre-gl-floorplan](https://github.com/TaroSchenker/maplibre-gl-floorplan) - Renders multi-level RFC-7946 indoor GeoJSON floor plans (rooms, wall strokes, optional 3D wall extrusions, and labels) with a level-switcher control; maintained by [Floor Plan Drawer](https://floorplandrawer.com/).
