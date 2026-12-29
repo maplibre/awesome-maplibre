@@ -521,6 +521,7 @@ are designated with a ✅, and hosted projects with a 💙.
 
 - 💙 [MapLibre Native Android Examples](https://github.com/maplibre/maplibre-native-android-examples) - Example code for MapLibre Native on Android.
 - 💙 [MapLibre Android Auto Sample](https://github.com/maplibre/MapLibre-Android-Auto-Sample) - Sample app for using MapLibre with Android Auto and Automotive.
+- [Arabic Map Labels Lab](https://taza-ae.github.io/arabic-map-labels-lab/) ([Code](https://github.com/taza-ae/arabic-map-labels-lab)) - Compare Arabic and bilingual labels in MapLibre GL JS with browser text using twelve Dubai place names.
 - [Expo MapLibre native + web demo](https://github.com/Jaza/expo-maplibre-native-plus-web-demo) - Demo Expo app using [maplibre-react-native](https://github.com/maplibre/maplibre-react-native) for native, and falling back to [react-map-gl](https://github.com/visgl/react-map-gl) with [maplibre-gl-js](https://github.com/maplibre/maplibre-gl-js) for web.
 - [gta6-map](https://github.com/wesomitsu/gta6-map) - Neon 3D MapLibre GL JS styles with place pins and stays and food demos. [demo](https://wesomitsu.github.io/gta6-map/)
 - [Merida 3D](https://merida3d.aracena.dev/) - Interactive 2D/3D cartography and architectural atlas of Merida State powered by MapLibre GL JS, Three.js, and PMTiles on Cloudflare Workers. [case study](https://aracena.dev/en/projects/merida-3d/)
