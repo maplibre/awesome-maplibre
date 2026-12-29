@@ -358,6 +358,7 @@ are designated with a ✅, and hosted projects with a 💙.
 - 💙 [earcut4j](https://github.com/maplibre/earcut4j) - Java implementation of the earcut polygon triangulation library.
 - 💙 [Spatial K](https://github.com/maplibre/spatial-k) - Kotlin Multiplatform libraries for working with geospatial data.
 - 💙 [MapLibre Agent Skills](https://github.com/maplibre/maplibre-agent-skills) - Community-maintained agent skills that help AI coding assistants write MapLibre GL JS code.
+- [Arabic Map Labels Lab](https://taza-ae.github.io/arabic-map-labels-lab/) ([Code](https://github.com/taza-ae/arabic-map-labels-lab)) - Compare Arabic and bilingual labels in MapLibre GL JS with browser text using twelve Dubai place names.
 - [GisBuilder](https://github.com/ignaciofagian/gisbuilder) - Open source web GIS app builder for MapLibre GL JS: a configuration-driven viewer with widgets and layout themes, a visual builder, and a converter for ArcGIS Web AppBuilder apps.
 - [Libre-studio](https://github.com/BleenIT/libre-studio) - A web-based management layer for Maplibre Martin, allowing the management of map sources, sprites and font glyphs, for ready-to-use custom maps.
 - [Map Studio](https://devenzi.com/map-studio.html) ([WordPress.org](https://wordpress.org/plugins/devenzi-map-studio/)) - Free WordPress plugin that puts MapLibre GL JS maps on OpenFreeMap tiles into any site, with a full-screen editor for places, areas and routes, a store finder and 3D buildings. No API key.
