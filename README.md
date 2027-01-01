@@ -463,6 +463,7 @@ are designated with a ✅, and hosted projects with a 💙.
 - [Nesso](https://nesso.fit) - Home-hunting app. MapLibre GL JS draws an OpenStreetMap basemap from one PMTiles archive per city, district polygons, and H3 cells of walk times computed from OpenStreetMap data, loaded by viewport.
 - [NZ’s authoritative and open digital basemap service](https://github.com/linz/basemaps) for LINZ and the public is using [MapLibre](https://github.com/linz/basemaps/pull/1689)
 - [On The Go Map](https://onthegomap.com) - A website for planning running and biking routes. Migrated to MapLibre
+- [Open Participatory Mapping](https://arsalan-fard.github.io/Open-Participatory-Mapping/) ([Code](https://github.com/Arsalan-Fard/Open-Participatory-Mapping)) - For running participatory mapping (PPGIS) surveys to generate paper map surveys, digitize the answers into GIS data, and discuss the collective results in workshops around an interactive map. Built with MapLibre GL JS.
 - [OpenHistoricalMap](https://www.openhistoricalmap.org/) – collaborative project to map the history of the world in detail, powered by MapLibre with maplibre-gl-leaflet
 - [OpenStreetMap Americana Style](https://github.com/osm-americana/openstreetmap-americana#openstreetmap-americana-style) - A quintessentially American map style, powered by [MapLibre](https://github.com/osm-americana/openstreetmap-americana#technology-stack)
 - [Otto Sensei](https://www.ottosensei.com/map) - World map of open jobs by city, built with MapLibre GL JS.
