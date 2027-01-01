@@ -324,6 +324,7 @@ are designated with a ✅, and hosted projects with a 💙.
   and MapLibre Native. [docs](https://marinecharts.io/docs) 
 - [Mercator](https://mercator.blue/) - Gridded earth data (weather, ocean, air quality, elevation) as value-encoded Web Mercator tiles, with an open-source MapLibre SDK for colormapped rasters, wind and current streamlines, arrows and contours.
 - [**Mierune**](https://www.mierune.co.jp/?lang=en)
+- [NIMBO](https://docs.nimbo.earth/tutorials/maplibre/) - Monthly satellite basemaps via TMS, with global 10 m Sentinel-2 mosaics and, where available, 2.5 m RGB imagery derived by super-resolution. The MapLibre GL JS demo runs without an account.
 - [OpenFreeMap](https://openfreemap.org/)
 - [OSM Americana Community Vector Tile Server](https://tile.ourmap.us/)
 - [Protomaps](https://protomaps.com/)
