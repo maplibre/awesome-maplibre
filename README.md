@@ -310,6 +310,7 @@ are designated with a ✅, and hosted projects with a 💙.
 - [HERE](https://www.here.com/docs/bundle/vector-tile-api-developer-guide/page/README.html)
 - [**JawgMaps**](https://www.jawg.io/)
 - [LatLng](https://www.latlng.work/free-maps-api/) - MapLibre-compatible OSM vector tiles, map styles, and static maps.
+- [Loadamap](https://loadamap.com/maplibre-tiles) - Hosted worldwide OpenStreetMap vector and raster tiles with MapLibre styles, plus terrain, geocoding and static maps.
 - [Mapbox](https://www.mapbox.com/)
 - [MapIron](https://mapiron.com/docs/maplibre) - Hosted OpenStreetMap vector and raster tiles with MapLibre styles, plus static map images and geocoding, on plans with hard monthly caps.
 - [MapMetrics GL / MapAtlas](https://mapatlas.eu) - Mapbox GL style-spec compatible mapping service with built-in MVT tiles, geocoding, routing, and search. [GitHub](https://github.com/MapMetrics/mapmetrics-gl)
