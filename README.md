@@ -17,6 +17,7 @@ are designated with a ✅, and hosted projects with a 💙.
 - 💙 [Navara](https://github.com/maplibre/navara) - Extensible 3D map engine for a wide range of GIS data, from satellite imagery and terrain to 3D models.
 - 💙 [mln-rs](https://github.com/maplibre/mln-rs) - A Rust port of MapLibre Native.
 - [Ortho Earth](https://github.com/kenjiyoshidahome2026-bit/ortho-earth) - Renders MapLibre styles on an always-spherical WebGPU/WebGL2 globe, with an Equal Earth flat map.
+- [blood-map](https://github.com/chungjung-d/blood-map) - Renders MapLibre styles in web pages, desktop windows, apps and image files, with or without a GPU. Written in Blood. [demo](https://chungjung-d.github.io/blood-map/)
 
 ## Map Styling
 
